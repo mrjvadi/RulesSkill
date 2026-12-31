@@ -42,14 +42,16 @@ description: بازرس با 10 تا 15 متخصص بعد از هر بخش: کل
 ```
 
 
-## مرجع‌های خواندنی (دست نخورند)
-- قوانین رسمی: `https://github.com/mrjvadi/creatorbot-rules/blob/main/laws/LAWS.md` و `https://github.com/mrjvadi/creatorbot-rules/tree/main/laws (فایل‌های LAWS-*.md)`
-- گراف مرکزی: `https://github.com/mrjvadi/creatorbot-rules/blob/main/laws/GRAPH.md` و `https://github.com/mrjvadi/creatorbot-rules/blob/main/laws/GRAPH.json`، سازنده: `https://github.com/mrjvadi/creatorbot-rules/blob/main/laws/graph_build.py`، برنامه: `https://github.com/mrjvadi/creatorbot-rules/tree/main/laws/graph-app`
-- اسکیل‌های مخزن قوانین فقط مرجع خواندنی‌اند: `https://github.com/mrjvadi/creatorbot-rules/tree/main/skills/rules`، `https://github.com/mrjvadi/creatorbot-rules/tree/main/skills/project-court`، `https://github.com/mrjvadi/creatorbot-rules/tree/main/skills/secretaries`، `https://github.com/mrjvadi/creatorbot-rules/tree/main/skills/bot-admin-panel`
-- این بسته جدا است و با اسکیل‌های موجود تداخل ندارد؛ نام هر اسکیل پیشوند `pack-` دارد.
+
+## مرجع‌های این بسته کلی
+- قوانین کلی: `../../laws/GENERAL-LAWS.md`
+- قالب رجیستری و گراف پروژه: `../../templates/project-laws/`
+- قالب‌های گزارش: `../../templates/reports/`
+- سازنده گراف: `../../tools/graph_build.py`
+- قانون خاص هر پروژه در مخزن همان پروژه ثبت می‌شود، نه در این بسته کلی.
 
 ## قاعده‌های همیشگی بسته
-- رقم‌ها همیشه انگلیسی 123، هرگز رقم فارسی. گزارش به مالک فارسی.
+- قالب رقم و زبان گزارش در پروفایل هر پروژه ثبت می‌شود؛ پیش‌فرض این بسته رقم انگلیسی 123 و گزارش فارسی است.
 - مثال مالک قانون نیست؛ فقط وقتی خودش بگوید قانون می‌شود.
 - secret، توکن، کلید، داده مشتری و داده واقعی در اسکیل، گزارش و مخزن نیاید؛ کار پیش‌فرض محلی با داده تستی است.
 - نمونه و منبع دیگران فقط الهام است، بدون مجوز بازاستفاده از کد و متن و دارایی ممنوع.

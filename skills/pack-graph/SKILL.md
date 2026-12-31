@@ -15,8 +15,8 @@ description: گراف مرکزی قوانین و اسکیل‌ها و پروژه
 - برای ثبت تازه: شناسه قانون/اسکیل/پروژه، عنوان، بخش‌ها و اتصال‌ها.
 
 ## جست‌وجو
-1. اول `https://github.com/mrjvadi/creatorbot-rules/blob/main/laws/GRAPH.md` و `GRAPH.json` خوانده می‌شود.
-2. هر موضوع با هر دو زبان پرس‌وجو می‌شود، مثلا «عضویت اجباری» و `mandatory join`؛ هر دو باید قانون درست را اول بیاورند.
+1. اول `../../templates/project-laws/GRAPH.md` و `GRAPH.json` (قالب خالی پروژه) خوانده می‌شود.
+2. هر موضوع با هر دو زبان پرس‌وجو می‌شود، مثلا «قانون نمونه» و `sample law`؛ هر دو باید قانون درست را اول بیاورند.
 3. نتیجه اشتباه (مثبت کاذب/منفی کاذب) نقص گراف است: در `graph_build.py` اصلاح، گراف بازسازی و پرس‌وجو دوباره اثبات می‌شود؛ با نتیجه غلط کار ادامه پیدا نمی‌کند.
 
 ## افزودن گره و یال
@@ -26,14 +26,10 @@ description: گراف مرکزی قوانین و اسکیل‌ها و پروژه
 
 ## بازسازی و اجرا
 ```bash
-# اول مخزن قوانین را بگیر: git clone https://github.com/mrjvadi/creatorbot-rules.git
-cd creatorbot-rules/laws
-python3 graph_build.py
-cd graph-app
-python3 app.py --port 8765
+python3 ../../tools/graph_build.py --project ../../templates/project-laws
 ```
 بعد در مرورگر: http://127.0.0.1:8765
-برنامه گراف جست‌وجو، ویرایش، افزودن/حذف قانون از بخش، نشاندن قانون در جای خودش و وصل کردن ربات یا بخش وب به قانون را دارد.
+سازنده گراف از رجیستری قوانین و اسکیل‌های همین بسته `GRAPH.json` و `GRAPH.md` می‌سازد؛ هر پروژه می‌تواند برنامه نمایش خودش را روی همین قالب بگذارد.
 
 ## خروجی و چک‌لیست پایان
 - [ ] پرس‌وجوی fa و en هر دو قانون/گره درست را اول آوردند.
@@ -50,14 +46,16 @@ python3 app.py --port 8765
 ```
 
 
-## مرجع‌های خواندنی (دست نخورند)
-- قوانین رسمی: `https://github.com/mrjvadi/creatorbot-rules/blob/main/laws/LAWS.md` و `https://github.com/mrjvadi/creatorbot-rules/tree/main/laws (فایل‌های LAWS-*.md)`
-- گراف مرکزی: `https://github.com/mrjvadi/creatorbot-rules/blob/main/laws/GRAPH.md` و `https://github.com/mrjvadi/creatorbot-rules/blob/main/laws/GRAPH.json`، سازنده: `https://github.com/mrjvadi/creatorbot-rules/blob/main/laws/graph_build.py`، برنامه: `https://github.com/mrjvadi/creatorbot-rules/tree/main/laws/graph-app`
-- اسکیل‌های مخزن قوانین فقط مرجع خواندنی‌اند: `https://github.com/mrjvadi/creatorbot-rules/tree/main/skills/rules`، `https://github.com/mrjvadi/creatorbot-rules/tree/main/skills/project-court`، `https://github.com/mrjvadi/creatorbot-rules/tree/main/skills/secretaries`، `https://github.com/mrjvadi/creatorbot-rules/tree/main/skills/bot-admin-panel`
-- این بسته جدا است و با اسکیل‌های موجود تداخل ندارد؛ نام هر اسکیل پیشوند `pack-` دارد.
+
+## مرجع‌های این بسته کلی
+- قوانین کلی: `../../laws/GENERAL-LAWS.md`
+- قالب رجیستری و گراف پروژه: `../../templates/project-laws/`
+- قالب‌های گزارش: `../../templates/reports/`
+- سازنده گراف: `../../tools/graph_build.py`
+- قانون خاص هر پروژه در مخزن همان پروژه ثبت می‌شود، نه در این بسته کلی.
 
 ## قاعده‌های همیشگی بسته
-- رقم‌ها همیشه انگلیسی 123، هرگز رقم فارسی. گزارش به مالک فارسی.
+- قالب رقم و زبان گزارش در پروفایل هر پروژه ثبت می‌شود؛ پیش‌فرض این بسته رقم انگلیسی 123 و گزارش فارسی است.
 - مثال مالک قانون نیست؛ فقط وقتی خودش بگوید قانون می‌شود.
 - secret، توکن، کلید، داده مشتری و داده واقعی در اسکیل، گزارش و مخزن نیاید؛ کار پیش‌فرض محلی با داده تستی است.
 - نمونه و منبع دیگران فقط الهام است، بدون مجوز بازاستفاده از کد و متن و دارایی ممنوع.
