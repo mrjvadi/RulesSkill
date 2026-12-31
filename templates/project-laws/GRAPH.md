@@ -35,7 +35,7 @@
 - `LAW-GEN-14` (law) — گزارش مرحله‌ای — Stage reports
 - `LAW-GEN-15` (law) — قوانین و توضیحات انگلیسی، گزارش به زبان کاربر — Laws and explanations in English, reports in the user language
 - `LAW-PANELGEN-01` (law) — کامپوننت واقعی، نه لایه نام‌گذاری — Real components, not a naming layer
-- `LAW-PANELGEN-02` (law) — حرکت آرام و احترام به کاهش حرکت — Calm motion and reduced motion
+- `LAW-PANELGEN-02` (law) — انیمیشن با Motion برای همه — Motion animation for everyone
 - `LAW-PANELGEN-03` (law) — صفحه کامل نه پاپ‌آپ — Full page not popup
 - `LAW-PANELGEN-04` (law) — بدون رفرش و پرش اسکرول — No refresh scroll jump
 - `LAW-PANELGEN-05` (law) — کلیک فضای خالی ناوبری ندارد — Empty-space click does not navigate

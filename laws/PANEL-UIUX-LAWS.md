@@ -10,11 +10,11 @@ These laws are for building every web panel, mobile panel, dashboard, customer c
 - Exception: None.
 - Test: Component list per page with its real source, checked in code and on the rendered page.
 
-## LAW-PANELGEN-02 — حرکت آرام و احترام به کاهش حرکت — Calm motion and reduced motion
-- Keywords: حرکت آرام پنل، انیمیشن، کاهش حرکت | calm panel motion, animation, reduced motion
-- Scope: Every panel.
-- Rule (EN): Motion only serves feedback, continuity and state change; it is short and calm, never delays navigation or loses place, and reduced-motion is always respected.
-- Explanation: One calm motion language across the panel; large lists never animate item by item.
+## LAW-PANELGEN-02 — انیمیشن با Motion برای همه — Motion animation for everyone
+- Keywords: انیمیشن با Motion برای همه، حرکت آرام پنل، کاهش حرکت | Motion animation for everyone, calm panel motion, reduced motion
+- Scope: Every panel and every web user interface, without exception.
+- Rule (EN): All interface animation uses the Motion library: motion/react in React interfaces and the Motion package in non-React web interfaces. Animation only serves feedback, continuity and state change; it is short and calm, never delays navigation or loses place, and reduced-motion is always respected. A hand-made animation system beside Motion is a defect; if Motion cannot run, the interface still works completely without animation and the reason is recorded.
+- Explanation: One Motion-based motion language across every panel and web interface; large lists never animate item by item and numbers count with English digits.
 - Exception: None.
 - Test: Main journey with reduced-motion on and off, no layout jump and no click delay.
 

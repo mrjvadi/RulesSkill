@@ -293,10 +293,10 @@
     {
       "id": "LAW-PANELGEN-02",
       "kind": "law",
-      "title": "حرکت آرام و احترام به کاهش حرکت — Calm motion and reduced motion",
-      "title_fa": "حرکت آرام و احترام به کاهش حرکت",
-      "title_en": "Calm motion and reduced motion",
-      "keywords": "حرکت آرام پنل، انیمیشن، کاهش حرکت | calm panel motion, animation, reduced motion",
+      "title": "انیمیشن با Motion برای همه — Motion animation for everyone",
+      "title_fa": "انیمیشن با Motion برای همه",
+      "title_en": "Motion animation for everyone",
+      "keywords": "انیمیشن با Motion برای همه، حرکت آرام پنل، کاهش حرکت | Motion animation for everyone, calm panel motion, reduced motion",
       "status": "approved",
       "source": "laws/PANEL-UIUX-LAWS.md"
     },
