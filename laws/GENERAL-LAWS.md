@@ -122,5 +122,13 @@ This file is the shared base. Project-specific laws live in that project's repos
 - Exception: None. Persian search keywords and bilingual titles are part of this law, not an exception.
 - Test: Every law entry has an English Rule and explanation and fa/en keywords, and fa and en search return the same law first.
 
+## LAW-GEN-16 — سطح مرکزی دو بخش: قوانین و کد — Central level in two parts: laws and code
+- Keywords: سطح مرکزی قوانین و کد، کد زیر نظر قوانین، هر کار از قوانین | central level laws and code, code under the laws, every action from the laws
+- Rule (EN): The central level of every project has two parts: one part for the laws and one part for the code itself. The code stands under the laws: everything the code does must follow the laws, and anything to be done inside the code is taken from the laws first. No code change, feature, fix or behaviour exists outside a governing law; if no law covers it, the law is written and approved first, then the code follows it. Where code and law disagree, the law wins and the code is corrected, or the conflict is recorded openly in the law itself, never silently.
+- Explanation: Laws are the single governing source and code is their execution. Reading order is always laws first, then code, so front, back and bots never drift apart.
+- Scope: Every project, every part and every code change.
+- Exception: None.
+- Test: Every code change names its governing law ids; a change with no governing law, or code contradicting its law, is returned by the court and the inspector.
+
 ## Where project-specific laws live
 Template: `templates/project-laws/LAWS.md` — id `LAW-<PROJECT>-<AREA>-NN`, scope, English law text and explanation, where each part lives, explicit exceptions, tests and evidence. Reports stay in the user's language.

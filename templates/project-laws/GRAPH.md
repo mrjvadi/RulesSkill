@@ -1,9 +1,9 @@
 # گراف پروژه
 
-- گره: 67
-- قانون: 55
+- گره: 68
+- قانون: 56
 - اسکیل: 11
-- یال: 106
+- یال: 107
 
 ## گره‌ها
 - `LAW-DBSEC-01` (law) — بررسی امنیتی دیتابیس قبل از تحویل — Database security review before delivery
@@ -34,6 +34,7 @@
 - `LAW-GEN-13` (law) — نمونه دیگران — Other people's samples
 - `LAW-GEN-14` (law) — گزارش مرحله‌ای — Stage reports
 - `LAW-GEN-15` (law) — قوانین و توضیحات انگلیسی، گزارش به زبان کاربر — Laws and explanations in English, reports in the user language
+- `LAW-GEN-16` (law) — سطح مرکزی دو بخش: قوانین و کد — Central level in two parts: laws and code
 - `LAW-PANELGEN-01` (law) — کامپوننت واقعی، نه لایه نام‌گذاری — Real components, not a naming layer
 - `LAW-PANELGEN-02` (law) — انیمیشن با Motion برای همه — Motion animation for everyone
 - `LAW-PANELGEN-03` (law) — صفحه کامل نه پاپ‌آپ — Full page not popup

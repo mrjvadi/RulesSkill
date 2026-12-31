@@ -281,6 +281,16 @@
       "source": "laws/GENERAL-LAWS.md"
     },
     {
+      "id": "LAW-GEN-16",
+      "kind": "law",
+      "title": "سطح مرکزی دو بخش: قوانین و کد — Central level in two parts: laws and code",
+      "title_fa": "سطح مرکزی دو بخش: قوانین و کد",
+      "title_en": "Central level in two parts: laws and code",
+      "keywords": "سطح مرکزی قوانین و کد، کد زیر نظر قوانین، هر کار از قوانین | central level laws and code, code under the laws, every action from the laws",
+      "status": "approved",
+      "source": "laws/GENERAL-LAWS.md"
+    },
+    {
       "id": "LAW-PANELGEN-01",
       "kind": "law",
       "title": "کامپوننت واقعی، نه لایه نام‌گذاری — Real components, not a naming layer",
@@ -866,6 +876,11 @@
       "kind": "registered_in"
     },
     {
+      "from": "LAW-GEN-16",
+      "to": "registry",
+      "kind": "registered_in"
+    },
+    {
       "from": "LAW-PANELGEN-01",
       "to": "pack-panel-uiux",
       "kind": "executed_by"
@@ -1192,9 +1207,9 @@
     }
   ],
   "counts": {
-    "nodes": 67,
-    "edges": 106,
-    "laws": 55,
+    "nodes": 68,
+    "edges": 107,
+    "laws": 56,
     "skills": 11
   }
 }
