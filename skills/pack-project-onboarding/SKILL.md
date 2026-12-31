@@ -16,6 +16,8 @@ description: چطور پروژه یا ربات تازه این بسته را م�
 6. `../pack-specialists/` متخصص‌ها و 4 نقش ثابت.
 7. `../pack-inspector/` دروازه بازرس.
 8. `../pack-models/` مدل استفاده همان نوع پروژه.
+9. `../pack-panel-uiux/` قوانین سخت UI/UX هر پنل.
+10. `../pack-database-security/` بررسی امنیتی SQL و دیتابیس.
 
 ## قدم‌های گرفتن بسته
 1. مدل پروژه از `../pack-models/` انتخاب می‌شود: ربات تلگرام، برنامه وب/پنل، سرویس بک‌اند یا پروژه کامل چندبخشی.
@@ -59,6 +61,10 @@ description: چطور پروژه یا ربات تازه این بسته را م�
 
 ## مرجع‌های این بسته کلی
 - قوانین کلی: `../../laws/GENERAL-LAWS.md`
+- قوانین عمومی پنل: `../../laws/PANEL-UIUX-LAWS.md`
+- استاندارد فایل و package: `../../laws/FILE-PACKAGE-LAWS.md`
+- امنیت و اتصال خارجی: `../../laws/SECURITY-LAWS.md`
+- بررسی امنیتی دیتابیس: `../../laws/DATABASE-SECURITY-LAWS.md`
 - قالب رجیستری و گراف پروژه: `../../templates/project-laws/`
 - قالب‌های گزارش: `../../templates/reports/`
 - سازنده گراف: `../../tools/graph_build.py`

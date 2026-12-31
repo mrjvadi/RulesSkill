@@ -28,8 +28,15 @@ description: گراف مرکزی قوانین و اسکیل‌ها و پروژه
 ```bash
 python3 ../../tools/graph_build.py --project ../../templates/project-laws
 ```
-بعد در مرورگر: http://127.0.0.1:8765
-سازنده گراف از رجیستری قوانین و اسکیل‌های همین بسته `GRAPH.json` و `GRAPH.md` می‌سازد؛ هر پروژه می‌تواند برنامه نمایش خودش را روی همین قالب بگذارد.
+این بسته سطح UI اجرایی و سرور نمایش گراف ندارد؛ سازنده گراف فقط `GRAPH.json` و `GRAPH.md` می‌سازد. هر نمایش گراف آینده تابع `../../laws/PANEL-UIUX-LAWS.md` و چک‌لیست `../pack-panel-uiux/` است.
+
+جست‌وجو و بررسی سلامت بسته:
+
+```bash
+python3 ../../tools/graph_build.py --project ../../templates/project-laws --search "منوی کناری موبایل"
+python3 ../../tools/graph_build.py --project ../../templates/project-laws --search "mobile sidebar"
+python3 ../../tools/graph_build.py --check
+```
 
 ## خروجی و چک‌لیست پایان
 - [ ] پرس‌وجوی fa و en هر دو قانون/گره درست را اول آوردند.
@@ -49,6 +56,10 @@ python3 ../../tools/graph_build.py --project ../../templates/project-laws
 
 ## مرجع‌های این بسته کلی
 - قوانین کلی: `../../laws/GENERAL-LAWS.md`
+- قوانین عمومی پنل: `../../laws/PANEL-UIUX-LAWS.md`
+- استاندارد فایل و package: `../../laws/FILE-PACKAGE-LAWS.md`
+- امنیت و اتصال خارجی: `../../laws/SECURITY-LAWS.md`
+- بررسی امنیتی دیتابیس: `../../laws/DATABASE-SECURITY-LAWS.md`
 - قالب رجیستری و گراف پروژه: `../../templates/project-laws/`
 - قالب‌های گزارش: `../../templates/reports/`
 - سازنده گراف: `../../tools/graph_build.py`

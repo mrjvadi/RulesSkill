@@ -1,57 +1,1140 @@
 {
   "nodes": [
     {
+      "id": "LAW-DBSEC-01",
+      "kind": "law",
+      "title": "بررسی امنیتی دیتابیس قبل از تحویل — Database security review before delivery",
+      "title_fa": "بررسی امنیتی دیتابیس قبل از تحویل",
+      "title_en": "Database security review before delivery",
+      "keywords": "بررسی امنیتی دیتابیس، بررسی امنیتی SQL | database security review, SQL security review",
+      "status": "approved",
+      "source": "laws/DATABASE-SECURITY-LAWS.md"
+    },
+    {
+      "id": "LAW-DBSEC-02",
+      "kind": "law",
+      "title": "تزریق SQL و جدایی مستاجر — SQL injection tenant isolation",
+      "title_fa": "تزریق SQL و جدایی مستاجر",
+      "title_en": "SQL injection tenant isolation",
+      "keywords": "تزریق SQL و جدایی مستاجر، query پارامتری | SQL injection tenant isolation, parameterized query",
+      "status": "approved",
+      "source": "laws/DATABASE-SECURITY-LAWS.md"
+    },
+    {
+      "id": "LAW-DBSEC-03",
+      "kind": "law",
+      "title": "کمترین دسترسی و جدا بودن نقش‌ها — Least privilege and separate roles",
+      "title_fa": "کمترین دسترسی و جدا بودن نقش‌ها",
+      "title_en": "Least privilege and separate roles",
+      "keywords": "کمترین دسترسی دیتابیس، نقش runtime، بدون superuser | least privilege database, runtime role, no superuser",
+      "status": "approved",
+      "source": "laws/DATABASE-SECURITY-LAWS.md"
+    },
+    {
+      "id": "LAW-DBSEC-04",
+      "kind": "law",
+      "title": "secret و رمزنگاری و ماسک داده — Secrets, encryption and data masking",
+      "title_fa": "secret و رمزنگاری و ماسک داده",
+      "title_en": "Secrets, encryption and data masking",
+      "keywords": "secret دیتابیس، رمزنگاری داده، ماسک داده حساس | database secret, data encryption, sensitive data masking",
+      "status": "approved",
+      "source": "laws/DATABASE-SECURITY-LAWS.md"
+    },
+    {
+      "id": "LAW-DBSEC-05",
+      "kind": "law",
+      "title": "درستی داده، پول و سهمیه — Data integrity, money and quota",
+      "title_fa": "درستی داده، پول و سهمیه",
+      "title_en": "Data integrity, money and quota",
+      "keywords": "تراکنش پول سهمیه، idempotency دیتابیس، constraint یکتایی | money quota transaction, database idempotency, unique constraint",
+      "status": "approved",
+      "source": "laws/DATABASE-SECURITY-LAWS.md"
+    },
+    {
+      "id": "LAW-DBSEC-06",
+      "kind": "law",
+      "title": "migration و backup و عملکرد امن — Safe migration, backup and performance",
+      "title_fa": "migration و backup و عملکرد امن",
+      "title_en": "Safe migration, backup and performance",
+      "keywords": "migration افزایشی، rollback backup دیتابیس، query سنگین | additive migration, database rollback backup, heavy query",
+      "status": "approved",
+      "source": "laws/DATABASE-SECURITY-LAWS.md"
+    },
+    {
+      "id": "LAW-EXTCONN-01",
+      "kind": "law",
+      "title": "امنیت اتصال خارجی، هر گونه بدون استثنا — External connection security, every kind without exception",
+      "title_fa": "امنیت اتصال خارجی، هر گونه بدون استثنا",
+      "title_en": "External connection security, every kind without exception",
+      "keywords": "امنیت اتصال خارجی، هر اتصال شبکه‌ای | external connection security, every network connection",
+      "status": "approved",
+      "source": "laws/SECURITY-LAWS.md"
+    },
+    {
+      "id": "LAW-EXTCONN-02",
+      "kind": "law",
+      "title": "وب‌هوک و SSRF و احراز اتصال — Webhook SSRF and connection authentication",
+      "title_fa": "وب‌هوک و SSRF و احراز اتصال",
+      "title_en": "Webhook SSRF and connection authentication",
+      "keywords": "وب‌هوک و SSRF، امضای پیام و replay | webhook SSRF, message signature replay",
+      "status": "approved",
+      "source": "laws/SECURITY-LAWS.md"
+    },
+    {
+      "id": "LAW-EXTCONN-03",
+      "kind": "law",
+      "title": "قطع و خطا و سقف اتصال خارجی — External connection failure and limits",
+      "title_fa": "قطع و خطا و سقف اتصال خارجی",
+      "title_en": "External connection failure and limits",
+      "keywords": "قطع سرویس خارجی، timeout retry idempotency، سقف هزینه اتصال | external service outage, timeout retry idempotency, connection cost cap",
+      "status": "approved",
+      "source": "laws/SECURITY-LAWS.md"
+    },
+    {
+      "id": "LAW-FILEPKG-01",
+      "kind": "law",
+      "title": "استاندارد فایل و package، کل کد در یک فایل نه — File and package standard, not all code in one file",
+      "title_fa": "استاندارد فایل و package، کل کد در یک فایل نه",
+      "title_en": "File and package standard, not all code in one file",
+      "keywords": "استاندارد فایل و پکیج، ساختار حرفه‌ای فایل‌ها | file and package standard, professional file structure",
+      "status": "approved",
+      "source": "laws/FILE-PACKAGE-LAWS.md"
+    },
+    {
+      "id": "LAW-FILEPKG-02",
+      "kind": "law",
+      "title": "کد تکراری ممنوع، بخش مشترک package مشترک — No duplicate code, shared part as a shared package",
+      "title_fa": "کد تکراری ممنوع، بخش مشترک package مشترک",
+      "title_en": "No duplicate code, shared part as a shared package",
+      "keywords": "کد تکراری ممنوع، پکیج مشترک، ماژول مشترک | no duplicate code, shared package, shared module",
+      "status": "approved",
+      "source": "laws/FILE-PACKAGE-LAWS.md"
+    },
+    {
+      "id": "LAW-FILEPKG-03",
+      "kind": "law",
+      "title": "وابستگی یک‌طرفه و مرز روشن package — One-way dependencies and clear package boundaries",
+      "title_fa": "وابستگی یک‌طرفه و مرز روشن package",
+      "title_en": "One-way dependencies and clear package boundaries",
+      "keywords": "وابستگی یک‌طرفه، مرز پکیج، بدون چرخه وابستگی | one way dependencies, package boundary, no dependency cycle",
+      "status": "approved",
+      "source": "laws/FILE-PACKAGE-LAWS.md"
+    },
+    {
+      "id": "LAW-FILEPKG-04",
+      "kind": "law",
+      "title": "تست کنار همان بخش و کامنت لازم — Tests beside the part, comments where needed",
+      "title_fa": "تست کنار همان بخش و کامنت لازم",
+      "title_en": "Tests beside the part, comments where needed",
+      "keywords": "تست کنار بخش، کامنت توضیحی، تست تکرار و وابستگی | tests beside the part, explanatory comments, duplication dependency tests",
+      "status": "approved",
+      "source": "laws/FILE-PACKAGE-LAWS.md"
+    },
+    {
+      "id": "LAW-GEN-01",
+      "kind": "law",
+      "title": "اول قانون، بعد کار — Law first, then work",
+      "title_fa": "اول قانون، بعد کار",
+      "title_en": "Law first, then work",
+      "keywords": "اول قانون بعد کار | law first then work",
+      "status": "approved",
+      "source": "laws/GENERAL-LAWS.md"
+    },
+    {
+      "id": "LAW-GEN-02",
+      "kind": "law",
+      "title": "یک قانون مشترک برای همه بخش‌ها — One shared law for all parts",
+      "title_fa": "یک قانون مشترک برای همه بخش‌ها",
+      "title_en": "One shared law for all parts",
+      "keywords": "قانون مشترک همه بخش‌ها | one shared law all parts",
+      "status": "approved",
+      "source": "laws/GENERAL-LAWS.md"
+    },
+    {
+      "id": "LAW-GEN-03",
+      "kind": "law",
+      "title": "بدون گپ — No gap",
+      "title_fa": "بدون گپ",
+      "title_en": "No gap",
+      "keywords": "بدون گپ، طرف گمشده | no gap, missing side",
+      "status": "approved",
+      "source": "laws/GENERAL-LAWS.md"
+    },
+    {
+      "id": "LAW-GEN-04",
+      "kind": "law",
+      "title": "فایل و ماژول مشترک — Shared file and module",
+      "title_fa": "فایل و ماژول مشترک",
+      "title_en": "Shared file and module",
+      "keywords": "فایل مشترک، ماژول مشترک | shared file, shared module",
+      "status": "approved",
+      "source": "laws/GENERAL-LAWS.md"
+    },
+    {
+      "id": "LAW-GEN-05",
+      "kind": "law",
+      "title": "منشی قبل از دادگاه — Secretaries before the court",
+      "title_fa": "منشی قبل از دادگاه",
+      "title_en": "Secretaries before the court",
+      "keywords": "منشی قبل از دادگاه، برگه استخراج | secretaries before court, extraction sheet",
+      "status": "approved",
+      "source": "laws/GENERAL-LAWS.md"
+    },
+    {
+      "id": "LAW-GEN-06",
+      "kind": "law",
+      "title": "دادگاه و اعمال همان چرخه — Court and same-cycle application",
+      "title_fa": "دادگاه و اعمال همان چرخه",
+      "title_en": "Court and same-cycle application",
+      "keywords": "دادگاه اعمال همان چرخه | court same cycle application",
+      "status": "approved",
+      "source": "laws/GENERAL-LAWS.md"
+    },
+    {
+      "id": "LAW-GEN-07",
+      "kind": "law",
+      "title": "بازرس بعد از هر بخش — Inspector after every part",
+      "title_fa": "بازرس بعد از هر بخش",
+      "title_en": "Inspector after every part",
+      "keywords": "بازرس بعد از هر بخش | inspector after every part",
+      "status": "approved",
+      "source": "laws/GENERAL-LAWS.md"
+    },
+    {
+      "id": "LAW-GEN-08",
+      "kind": "law",
+      "title": "گراف مرکزی — Central graph",
+      "title_fa": "گراف مرکزی",
+      "title_en": "Central graph",
+      "keywords": "گراف مرکزی قوانین | central law graph",
+      "status": "approved",
+      "source": "laws/GENERAL-LAWS.md"
+    },
+    {
+      "id": "LAW-GEN-09",
+      "kind": "law",
+      "title": "دامنه هر بخش — Scope of every part",
+      "title_fa": "دامنه هر بخش",
+      "title_en": "Scope of every part",
+      "keywords": "دامنه هر بخش، پنل هر واحد | scope of every part, unit panel",
+      "status": "approved",
+      "source": "laws/GENERAL-LAWS.md"
+    },
+    {
+      "id": "LAW-GEN-10",
+      "kind": "law",
+      "title": "مثال قانون نیست — An example is not a law",
+      "title_fa": "مثال قانون نیست",
+      "title_en": "An example is not a law",
+      "keywords": "مثال قانون نیست | example is not a law",
+      "status": "approved",
+      "source": "laws/GENERAL-LAWS.md"
+    },
+    {
+      "id": "LAW-GEN-11",
+      "kind": "law",
+      "title": "مدرک، نه ادعا — Evidence, not claims",
+      "title_fa": "مدرک، نه ادعا",
+      "title_en": "Evidence, not claims",
+      "keywords": "مدرک نه ادعا | evidence not claims",
+      "status": "approved",
+      "source": "laws/GENERAL-LAWS.md"
+    },
+    {
+      "id": "LAW-GEN-12",
+      "kind": "law",
+      "title": "امنیت و داده — Security and data",
+      "title_fa": "امنیت و داده",
+      "title_en": "Security and data",
+      "keywords": "امنیت و داده، secret | security and data, secret",
+      "status": "approved",
+      "source": "laws/GENERAL-LAWS.md"
+    },
+    {
+      "id": "LAW-GEN-13",
+      "kind": "law",
+      "title": "نمونه دیگران — Other people's samples",
+      "title_fa": "نمونه دیگران",
+      "title_en": "Other people's samples",
+      "keywords": "نمونه دیگران الهام | other samples inspiration only",
+      "status": "approved",
+      "source": "laws/GENERAL-LAWS.md"
+    },
+    {
+      "id": "LAW-GEN-14",
+      "kind": "law",
+      "title": "گزارش مرحله‌ای — Stage reports",
+      "title_fa": "گزارش مرحله‌ای",
+      "title_en": "Stage reports",
+      "keywords": "گزارش مرحله‌ای | stage reports",
+      "status": "approved",
+      "source": "laws/GENERAL-LAWS.md"
+    },
+    {
+      "id": "LAW-GEN-15",
+      "kind": "law",
+      "title": "قوانین و توضیحات انگلیسی، گزارش به زبان کاربر — Laws and explanations in English, reports in the user language",
+      "title_fa": "قوانین و توضیحات انگلیسی، گزارش به زبان کاربر",
+      "title_en": "Laws and explanations in English, reports in the user language",
+      "keywords": "قوانین انگلیسی گزارش فارسی، زبان قانون و گزارش | laws english report user language, law and report language",
+      "status": "approved",
+      "source": "laws/GENERAL-LAWS.md"
+    },
+    {
+      "id": "LAW-PANELGEN-01",
+      "kind": "law",
+      "title": "کامپوننت واقعی، نه لایه نام‌گذاری — Real components, not a naming layer",
+      "title_fa": "کامپوننت واقعی، نه لایه نام‌گذاری",
+      "title_en": "Real components, not a naming layer",
+      "keywords": "کامپوننت واقعی پنل، shadcn، سیستم طراحی | real panel components, shadcn ui, design system components",
+      "status": "approved",
+      "source": "laws/PANEL-UIUX-LAWS.md"
+    },
+    {
+      "id": "LAW-PANELGEN-02",
+      "kind": "law",
+      "title": "حرکت آرام و احترام به کاهش حرکت — Calm motion and reduced motion",
+      "title_fa": "حرکت آرام و احترام به کاهش حرکت",
+      "title_en": "Calm motion and reduced motion",
+      "keywords": "حرکت آرام پنل، انیمیشن، کاهش حرکت | calm panel motion, animation, reduced motion",
+      "status": "approved",
+      "source": "laws/PANEL-UIUX-LAWS.md"
+    },
+    {
+      "id": "LAW-PANELGEN-03",
+      "kind": "law",
+      "title": "صفحه کامل نه پاپ‌آپ — Full page not popup",
+      "title_fa": "صفحه کامل نه پاپ‌آپ",
+      "title_en": "Full page not popup",
+      "keywords": "صفحه کامل نه پاپ‌آپ، مدیریت در صفحه کامل | full page not popup, management full page",
+      "status": "approved",
+      "source": "laws/PANEL-UIUX-LAWS.md"
+    },
+    {
+      "id": "LAW-PANELGEN-04",
+      "kind": "law",
+      "title": "بدون رفرش و پرش اسکرول — No refresh scroll jump",
+      "title_fa": "بدون رفرش و پرش اسکرول",
+      "title_en": "No refresh scroll jump",
+      "keywords": "بدون رفرش و پرش اسکرول، حفظ جای کاربر | no refresh scroll jump, preserve user place",
+      "status": "approved",
+      "source": "laws/PANEL-UIUX-LAWS.md"
+    },
+    {
+      "id": "LAW-PANELGEN-05",
+      "kind": "law",
+      "title": "کلیک فضای خالی ناوبری ندارد — Empty-space click does not navigate",
+      "title_fa": "کلیک فضای خالی ناوبری ندارد",
+      "title_en": "Empty-space click does not navigate",
+      "keywords": "کلیک فضای خالی، ناوبری ناخواسته | empty space click, unintended navigation",
+      "status": "approved",
+      "source": "laws/PANEL-UIUX-LAWS.md"
+    },
+    {
+      "id": "LAW-PANELGEN-06",
+      "kind": "law",
+      "title": "برچسب کامل و تک‌خطی، بدون بریدگی — Complete single-line labels, no truncation",
+      "title_fa": "برچسب کامل و تک‌خطی، بدون بریدگی",
+      "title_en": "Complete single-line labels, no truncation",
+      "keywords": "بریدگی برچسب پنل، برچسب تک‌خطی کامل | panel label truncation, complete single line label",
+      "status": "approved",
+      "source": "laws/PANEL-UIUX-LAWS.md"
+    },
+    {
+      "id": "LAW-PANELGEN-07",
+      "kind": "law",
+      "title": "کارت جادار و دکمه هم‌اندازه — Spacious cards and equal buttons",
+      "title_fa": "کارت جادار و دکمه هم‌اندازه",
+      "title_en": "Spacious cards and equal buttons",
+      "keywords": "کارت جادار موبایل، دکمه هم‌اندازه، ردیف برچسب مقدار | spacious mobile card, equal buttons, label value row",
+      "status": "approved",
+      "source": "laws/PANEL-UIUX-LAWS.md"
+    },
+    {
+      "id": "LAW-PANELGEN-08",
+      "kind": "law",
+      "title": "منوی کناری دسته‌بندی‌شده درختی — Categorized tree sidebar",
+      "title_fa": "منوی کناری دسته‌بندی‌شده درختی",
+      "title_en": "Categorized tree sidebar",
+      "keywords": "منوی کناری موبایل، منوی درختی دسته‌بندی‌شده | mobile sidebar, categorized tree menu",
+      "status": "approved",
+      "source": "laws/PANEL-UIUX-LAWS.md"
+    },
+    {
+      "id": "LAW-PANELGEN-09",
+      "kind": "law",
+      "title": "آیکون و فونت داخلی و پایدار — Internal stable icons and fonts",
+      "title_fa": "آیکون و فونت داخلی و پایدار",
+      "title_en": "Internal stable icons and fonts",
+      "keywords": "آیکون داخلی پنل، فونت داخلی، بدون CDN | internal panel icons, internal font, no CDN",
+      "status": "approved",
+      "source": "laws/PANEL-UIUX-LAWS.md"
+    },
+    {
+      "id": "LAW-PANELGEN-10",
+      "kind": "law",
+      "title": "جستجو و فیلتر چسبان و قابل سوایپ — Sticky searchable filter row",
+      "title_fa": "جستجو و فیلتر چسبان و قابل سوایپ",
+      "title_en": "Sticky searchable filter row",
+      "keywords": "جستجوی چسبان، ردیف فیلتر، سوایپ افقی | sticky search, filter row, horizontal swipe",
+      "status": "approved",
+      "source": "laws/PANEL-UIUX-LAWS.md"
+    },
+    {
+      "id": "LAW-PANELGEN-11",
+      "kind": "law",
+      "title": "اکشن ردیف در منوی سه‌نقطه — Row actions in a three-dot menu",
+      "title_fa": "اکشن ردیف در منوی سه‌نقطه",
+      "title_en": "Row actions in a three-dot menu",
+      "keywords": "منوی سه‌نقطه ردیف، اکشن همیشه قابل دسترس | three dot row menu, always reachable actions",
+      "status": "approved",
+      "source": "laws/PANEL-UIUX-LAWS.md"
+    },
+    {
+      "id": "LAW-PANELGEN-12",
+      "kind": "law",
+      "title": "جدول دسکتاپ واقعی و کارت موبایل — Real desktop table, mobile cards",
+      "title_fa": "جدول دسکتاپ واقعی و کارت موبایل",
+      "title_en": "Real desktop table, mobile cards",
+      "keywords": "جدول دسکتاپ، کارت موبایل داده | desktop table, mobile data cards",
+      "status": "approved",
+      "source": "laws/PANEL-UIUX-LAWS.md"
+    },
+    {
+      "id": "LAW-PANELGEN-13",
+      "kind": "law",
+      "title": "چیدمان واقعی هر اندازه — Real layout for each size",
+      "title_fa": "چیدمان واقعی هر اندازه",
+      "title_en": "Real layout for each size",
+      "keywords": "چیدمان موبایل تبلت دسکتاپ، نقطه شکست سایدبار | mobile tablet desktop layout, sidebar breakpoint",
+      "status": "approved",
+      "source": "laws/PANEL-UIUX-LAWS.md"
+    },
+    {
+      "id": "LAW-PANELGEN-14",
+      "kind": "law",
+      "title": "راست‌چین و چپ‌چین، رقم انگلیسی، چندزبانه — RTL, LTR, English digits, multilingual",
+      "title_fa": "راست‌چین و چپ‌چین، رقم انگلیسی، چندزبانه",
+      "title_en": "RTL, LTR, English digits, multilingual",
+      "keywords": "راست‌چین چپ‌چین پنل، رقم انگلیسی، تعویض زبان زیرپنل | RTL LTR panel, English digits, language switch subpanel",
+      "status": "approved",
+      "source": "laws/PANEL-UIUX-LAWS.md"
+    },
+    {
+      "id": "LAW-PANELGEN-15",
+      "kind": "law",
+      "title": "توکن معنایی روشن و تیره — Semantic light and dark tokens",
+      "title_fa": "توکن معنایی روشن و تیره",
+      "title_en": "Semantic light and dark tokens",
+      "keywords": "توکن معنایی پنل، تم روشن تیره، بدون رنگ خام | semantic panel tokens, light dark theme, no raw color",
+      "status": "approved",
+      "source": "laws/PANEL-UIUX-LAWS.md"
+    },
+    {
+      "id": "LAW-PANELGEN-16",
+      "kind": "law",
+      "title": "حالت‌های کامل با راه بازیابی — Complete states with recovery",
+      "title_fa": "حالت‌های کامل با راه بازیابی",
+      "title_en": "Complete states with recovery",
+      "keywords": "حالت خالی خطا آفلاین پنل، راه بازیابی | empty error offline panel states, recovery path",
+      "status": "approved",
+      "source": "laws/PANEL-UIUX-LAWS.md"
+    },
+    {
+      "id": "LAW-PANELGEN-17",
+      "kind": "law",
+      "title": "تایید پیامد و دکمه قدیمی — Consequence confirmation and stale actions",
+      "title_fa": "تایید پیامد و دکمه قدیمی",
+      "title_en": "Consequence confirmation and stale actions",
+      "keywords": "تایید مبلغ حذف، دلیل اقدام، دکمه قدیمی | amount delete confirmation, action reason, stale button",
+      "status": "approved",
+      "source": "laws/PANEL-UIUX-LAWS.md"
+    },
+    {
+      "id": "LAW-PANELGEN-18",
+      "kind": "law",
+      "title": "ماسک داده حساس — Mask sensitive data",
+      "title_fa": "ماسک داده حساس",
+      "title_en": "Mask sensitive data",
+      "keywords": "ماسک داده حساس پنل، نمایش امن | mask sensitive panel data, safe display",
+      "status": "approved",
+      "source": "laws/PANEL-UIUX-LAWS.md"
+    },
+    {
+      "id": "LAW-PANELGEN-19",
+      "kind": "law",
+      "title": "داده نمایشی وارد حالت عادی نمی‌شود — Demo data never enters normal mode",
+      "title_fa": "داده نمایشی وارد حالت عادی نمی‌شود",
+      "title_en": "Demo data never enters normal mode",
+      "keywords": "داده نمایشی پنل، حالت عادی | demo data panel, normal mode",
+      "status": "approved",
+      "source": "laws/PANEL-UIUX-LAWS.md"
+    },
+    {
+      "id": "LAW-PANELGEN-20",
+      "kind": "law",
+      "title": "سطح شناور و پاپ‌آپ روی محتوا نمی‌نشیند — Floating surfaces never cover content",
+      "title_fa": "سطح شناور و پاپ‌آپ روی محتوا نمی‌نشیند",
+      "title_en": "Floating surfaces never cover content",
+      "keywords": "دکمه شناور پشتیبانی، پاپ‌آپ viewport، safe area | floating support button, popup viewport, safe area",
+      "status": "approved",
+      "source": "laws/PANEL-UIUX-LAWS.md"
+    },
+    {
+      "id": "LAW-PANELGEN-21",
+      "kind": "law",
+      "title": "داشبورد مرکز تصمیم — Dashboard as decision center",
+      "title_fa": "داشبورد مرکز تصمیم",
+      "title_en": "Dashboard as decision center",
+      "keywords": "داشبورد مرکز تصمیم، دسترسی سریع پنل | dashboard decision center, panel quick access",
+      "status": "approved",
+      "source": "laws/PANEL-UIUX-LAWS.md"
+    },
+    {
+      "id": "LAW-PANELGEN-22",
+      "kind": "law",
+      "title": "دامنه جدا، زبان دیداری یکی — Separate domains, one visual language",
+      "title_fa": "دامنه جدا، زبان دیداری یکی",
+      "title_en": "Separate domains, one visual language",
+      "keywords": "دامنه مدیریت کنسول مشتری، پنل هر واحد | management customer console domain, unit panel scope",
+      "status": "approved",
+      "source": "laws/PANEL-UIUX-LAWS.md"
+    },
+    {
+      "id": "LAW-PANELGEN-23",
+      "kind": "law",
+      "title": "سیستم طراحی مشترک یک بار — Shared design system, built once",
+      "title_fa": "سیستم طراحی مشترک یک بار",
+      "title_en": "Shared design system, built once",
+      "keywords": "سیستم طراحی مشترک، کامپوننت مشترک یک بار | shared design system, shared component once",
+      "status": "approved",
+      "source": "laws/PANEL-UIUX-LAWS.md"
+    },
+    {
+      "id": "LAW-PANELGEN-24",
+      "kind": "law",
+      "title": "دسترس‌پذیری، عملکرد و سفر کامل — Accessibility, performance and full journey",
+      "title_fa": "دسترس‌پذیری، عملکرد و سفر کامل",
+      "title_en": "Accessibility, performance and full journey",
+      "keywords": "دسترس‌پذیری پنل، هدف لمسی، سفر کامل کاربر | panel accessibility, touch target, full user journey",
+      "status": "approved",
+      "source": "laws/PANEL-UIUX-LAWS.md"
+    },
+    {
+      "id": "LAW-PANELGEN-25",
+      "kind": "law",
+      "title": "نشست و امنیت مرورگر پنل — Panel session and browser security",
+      "title_fa": "نشست و امنیت مرورگر پنل",
+      "title_en": "Panel session and browser security",
+      "keywords": "نشست پنل CSRF XSS، امنیت مرورگر پنل | panel session CSRF XSS, panel browser security",
+      "status": "approved",
+      "source": "laws/PANEL-UIUX-LAWS.md"
+    },
+    {
+      "id": "LAW-SEC-01",
+      "kind": "law",
+      "title": "هکر دفاعی همیشه حاضر — Always-on defensive hacker",
+      "title_fa": "هکر دفاعی همیشه حاضر",
+      "title_en": "Always-on defensive hacker",
+      "keywords": "هکر دفاعی همیشه حاضر، متخصص امنیتی ثابت | always-on defensive hacker, standing security specialist",
+      "status": "approved",
+      "source": "laws/SECURITY-LAWS.md"
+    },
+    {
+      "id": "LAW-SEC-02",
+      "kind": "law",
+      "title": "تست منفی امنیتی و دروازه P0 — Security negative tests and the P0 gate",
+      "title_fa": "تست منفی امنیتی و دروازه P0",
+      "title_en": "Security negative tests and the P0 gate",
+      "keywords": "تست منفی امنیتی، دروازه P0، dissent امنیتی | security negative tests, P0 gate, security dissent",
+      "status": "approved",
+      "source": "laws/SECURITY-LAWS.md"
+    },
+    {
       "id": "registry",
       "kind": "registry",
-      "title": "templates/project-laws"
+      "title": "registry",
+      "title_fa": "رجیستری قوانین",
+      "title_en": "law registry",
+      "keywords": "",
+      "source": "templates/project-laws"
     },
     {
       "id": "pack-board",
       "kind": "skill",
-      "title": "pack-board"
+      "title": "pack-board",
+      "title_fa": "هیئت مدیره هر بخش: مدیر کل و مدیر بک‌اند و فرانت‌اند و ربات‌ها و پول و امنیت و محصول و پشتیبانی، با حدود اختیار.",
+      "title_en": "",
+      "keywords": "هیئت مدیره هر بخش: مدیر کل و مدیر بک‌اند و فرانت‌اند و ربات‌ها و پول و امنیت و محصول و پشتیبانی، با حدود اختیار.",
+      "source": "skills/pack-board/SKILL.md"
     },
     {
       "id": "pack-court",
       "kind": "skill",
-      "title": "pack-court"
+      "title": "pack-court",
+      "title_fa": "دادگاه کامل: قاضی ارشد قوانین، قاضی بک‌اند و فرانت‌اند و ربات، هیئت 24 نفره، رای و dissent، اعمال در همان چرخه.",
+      "title_en": "",
+      "keywords": "دادگاه کامل: قاضی ارشد قوانین، قاضی بک‌اند و فرانت‌اند و ربات، هیئت 24 نفره، رای و dissent، اعمال در همان چرخه.",
+      "source": "skills/pack-court/SKILL.md"
+    },
+    {
+      "id": "pack-database-security",
+      "kind": "skill",
+      "title": "pack-database-security",
+      "title_fa": "بررسی امنیتی SQL و دیتابیس هر پروژه با متخصص امنیت و متخصص دیتابیس جدا از نویسنده: تزریق، جدایی مستاجر و RLS، کمترین دسترسی، secret و رمزنگاری، تراکنش و idempotency، migration و backup آزموده.",
+      "title_en": "",
+      "keywords": "بررسی امنیتی SQL و دیتابیس هر پروژه با متخصص امنیت و متخصص دیتابیس جدا از نویسنده: تزریق، جدایی مستاجر و RLS، کمترین دسترسی، secret و رمزنگاری، تراکنش و idempotency، migration و backup آزموده.",
+      "source": "skills/pack-database-security/SKILL.md"
     },
     {
       "id": "pack-graph",
       "kind": "skill",
-      "title": "pack-graph"
+      "title": "pack-graph",
+      "title_fa": "گراف مرکزی قوانین و اسکیل‌ها و پروژه‌ها: جست‌وجوی fa/en، افزودن گره و یال، بازسازی و اجرای برنامه گراف.",
+      "title_en": "",
+      "keywords": "گراف مرکزی قوانین و اسکیل‌ها و پروژه‌ها: جست‌وجوی fa/en، افزودن گره و یال، بازسازی و اجرای برنامه گراف.",
+      "source": "skills/pack-graph/SKILL.md"
     },
     {
       "id": "pack-inspector",
       "kind": "skill",
-      "title": "pack-inspector"
+      "title": "pack-inspector",
+      "title_fa": "بازرس با 10 تا 15 متخصص بعد از هر بخش: کل پروژه، تست، دیتابیس، اتصال بیرونی، تکرار و بهینه بودن، تا تایید.",
+      "title_en": "",
+      "keywords": "بازرس با 10 تا 15 متخصص بعد از هر بخش: کل پروژه، تست، دیتابیس، اتصال بیرونی، تکرار و بهینه بودن، تا تایید.",
+      "source": "skills/pack-inspector/SKILL.md"
     },
     {
       "id": "pack-models",
       "kind": "skill",
-      "title": "pack-models"
+      "title": "pack-models",
+      "title_fa": "مدل ربات تلگرام، مدل برنامه وب و پنل، مدل سرویس بک‌اند و مدل پروژه کامل چندبخشی و ترتیب خواندن اسکیل‌ها.",
+      "title_en": "",
+      "keywords": "مدل ربات تلگرام، مدل برنامه وب و پنل، مدل سرویس بک‌اند و مدل پروژه کامل چندبخشی و ترتیب خواندن اسکیل‌ها.",
+      "source": "skills/pack-models/SKILL.md"
+    },
+    {
+      "id": "pack-panel-uiux",
+      "kind": "skill",
+      "title": "pack-panel-uiux",
+      "title_fa": "قوانین سخت UI/UX هر پنل وب و موبایل و داشبورد و کنسول مشتری و پنل محصول: کامپوننت واقعی، صفحه کامل، بدون رفرش، برچسب کامل، منوی درختی، RTL و رقم انگلیسی، حالت‌ها، تایید پیامد و سفر کامل.",
+      "title_en": "",
+      "keywords": "قوانین سخت UI/UX هر پنل وب و موبایل و داشبورد و کنسول مشتری و پنل محصول: کامپوننت واقعی، صفحه کامل، بدون رفرش، برچسب کامل، منوی درختی، RTL و رقم انگلیسی، حالت‌ها، تایید پیامد و سفر کامل.",
+      "source": "skills/pack-panel-uiux/SKILL.md"
     },
     {
       "id": "pack-project-onboarding",
       "kind": "skill",
-      "title": "pack-project-onboarding"
+      "title": "pack-project-onboarding",
+      "title_fa": "چطور پروژه یا ربات تازه این بسته را می‌گیرد: بیس مشترک، بخش خاص پروژه، ثبت در گراف، چک‌لیست شروع و پایان.",
+      "title_en": "",
+      "keywords": "چطور پروژه یا ربات تازه این بسته را می‌گیرد: بیس مشترک، بخش خاص پروژه، ثبت در گراف، چک‌لیست شروع و پایان.",
+      "source": "skills/pack-project-onboarding/SKILL.md"
     },
     {
       "id": "pack-rules",
       "kind": "skill",
-      "title": "pack-rules"
+      "title": "pack-rules",
+      "title_fa": "قوانین مشترک و خاص پروژه: خواندن گراف و قوانین قبل از هر کار، ثبت قانون تازه، no-gap و هماهنگی وب و بک‌اند و ربات.",
+      "title_en": "",
+      "keywords": "قوانین مشترک و خاص پروژه: خواندن گراف و قوانین قبل از هر کار، ثبت قانون تازه، no-gap و هماهنگی وب و بک‌اند و ربات.",
+      "source": "skills/pack-rules/SKILL.md"
     },
     {
       "id": "pack-secretaries",
       "kind": "skill",
-      "title": "pack-secretaries"
+      "title": "pack-secretaries",
+      "title_fa": "منشی‌های تحقیق قبل از دادگاه: زنجیره منشی به منشی، مهندس ناظر، بازاریاب، مهندس UI، مهندس مشتری‌داری و اجتماعی و 3 منشی نام‌دار.",
+      "title_en": "",
+      "keywords": "منشی‌های تحقیق قبل از دادگاه: زنجیره منشی به منشی، مهندس ناظر، بازاریاب، مهندس UI، مهندس مشتری‌داری و اجتماعی و 3 منشی نام‌دار.",
+      "source": "skills/pack-secretaries/SKILL.md"
     },
     {
       "id": "pack-specialists",
       "kind": "skill",
-      "title": "pack-specialists"
+      "title": "pack-specialists",
+      "title_fa": "متخصص‌ها چطور انتخاب و بالا می‌آیند: مشتری، تستر، هکر دفاعی، برنامه‌نویس و متخصص هر بخش، مدرک و تحویل و برگشت نقص.",
+      "title_en": "",
+      "keywords": "متخصص‌ها چطور انتخاب و بالا می‌آیند: مشتری، تستر، هکر دفاعی، برنامه‌نویس و متخصص هر بخش، مدرک و تحویل و برگشت نقص.",
+      "source": "skills/pack-specialists/SKILL.md"
     }
   ],
   "edges": [
+    {
+      "from": "LAW-DBSEC-01",
+      "to": "pack-database-security",
+      "kind": "executed_by"
+    },
+    {
+      "from": "LAW-DBSEC-01",
+      "to": "registry",
+      "kind": "registered_in"
+    },
+    {
+      "from": "LAW-DBSEC-02",
+      "to": "pack-database-security",
+      "kind": "executed_by"
+    },
+    {
+      "from": "LAW-DBSEC-02",
+      "to": "registry",
+      "kind": "registered_in"
+    },
+    {
+      "from": "LAW-DBSEC-03",
+      "to": "pack-database-security",
+      "kind": "executed_by"
+    },
+    {
+      "from": "LAW-DBSEC-03",
+      "to": "registry",
+      "kind": "registered_in"
+    },
+    {
+      "from": "LAW-DBSEC-04",
+      "to": "pack-database-security",
+      "kind": "executed_by"
+    },
+    {
+      "from": "LAW-DBSEC-04",
+      "to": "registry",
+      "kind": "registered_in"
+    },
+    {
+      "from": "LAW-DBSEC-05",
+      "to": "pack-database-security",
+      "kind": "executed_by"
+    },
+    {
+      "from": "LAW-DBSEC-05",
+      "to": "registry",
+      "kind": "registered_in"
+    },
+    {
+      "from": "LAW-DBSEC-06",
+      "to": "pack-database-security",
+      "kind": "executed_by"
+    },
+    {
+      "from": "LAW-DBSEC-06",
+      "to": "registry",
+      "kind": "registered_in"
+    },
+    {
+      "from": "LAW-EXTCONN-01",
+      "to": "pack-specialists",
+      "kind": "executed_by"
+    },
+    {
+      "from": "LAW-EXTCONN-01",
+      "to": "registry",
+      "kind": "registered_in"
+    },
+    {
+      "from": "LAW-EXTCONN-02",
+      "to": "pack-specialists",
+      "kind": "executed_by"
+    },
+    {
+      "from": "LAW-EXTCONN-02",
+      "to": "registry",
+      "kind": "registered_in"
+    },
+    {
+      "from": "LAW-EXTCONN-03",
+      "to": "pack-specialists",
+      "kind": "executed_by"
+    },
+    {
+      "from": "LAW-EXTCONN-03",
+      "to": "registry",
+      "kind": "registered_in"
+    },
+    {
+      "from": "LAW-FILEPKG-01",
+      "to": "pack-rules",
+      "kind": "executed_by"
+    },
+    {
+      "from": "LAW-FILEPKG-01",
+      "to": "registry",
+      "kind": "registered_in"
+    },
+    {
+      "from": "LAW-FILEPKG-02",
+      "to": "pack-rules",
+      "kind": "executed_by"
+    },
+    {
+      "from": "LAW-FILEPKG-02",
+      "to": "registry",
+      "kind": "registered_in"
+    },
+    {
+      "from": "LAW-FILEPKG-03",
+      "to": "pack-rules",
+      "kind": "executed_by"
+    },
+    {
+      "from": "LAW-FILEPKG-03",
+      "to": "registry",
+      "kind": "registered_in"
+    },
+    {
+      "from": "LAW-FILEPKG-04",
+      "to": "pack-rules",
+      "kind": "executed_by"
+    },
+    {
+      "from": "LAW-FILEPKG-04",
+      "to": "registry",
+      "kind": "registered_in"
+    },
+    {
+      "from": "LAW-GEN-01",
+      "to": "registry",
+      "kind": "registered_in"
+    },
+    {
+      "from": "LAW-GEN-02",
+      "to": "registry",
+      "kind": "registered_in"
+    },
+    {
+      "from": "LAW-GEN-03",
+      "to": "registry",
+      "kind": "registered_in"
+    },
+    {
+      "from": "LAW-GEN-04",
+      "to": "registry",
+      "kind": "registered_in"
+    },
+    {
+      "from": "LAW-GEN-05",
+      "to": "registry",
+      "kind": "registered_in"
+    },
+    {
+      "from": "LAW-GEN-06",
+      "to": "registry",
+      "kind": "registered_in"
+    },
+    {
+      "from": "LAW-GEN-07",
+      "to": "registry",
+      "kind": "registered_in"
+    },
+    {
+      "from": "LAW-GEN-08",
+      "to": "registry",
+      "kind": "registered_in"
+    },
+    {
+      "from": "LAW-GEN-09",
+      "to": "registry",
+      "kind": "registered_in"
+    },
+    {
+      "from": "LAW-GEN-10",
+      "to": "registry",
+      "kind": "registered_in"
+    },
+    {
+      "from": "LAW-GEN-11",
+      "to": "registry",
+      "kind": "registered_in"
+    },
+    {
+      "from": "LAW-GEN-12",
+      "to": "registry",
+      "kind": "registered_in"
+    },
+    {
+      "from": "LAW-GEN-13",
+      "to": "registry",
+      "kind": "registered_in"
+    },
+    {
+      "from": "LAW-GEN-14",
+      "to": "registry",
+      "kind": "registered_in"
+    },
+    {
+      "from": "LAW-GEN-15",
+      "to": "registry",
+      "kind": "registered_in"
+    },
+    {
+      "from": "LAW-PANELGEN-01",
+      "to": "pack-panel-uiux",
+      "kind": "executed_by"
+    },
+    {
+      "from": "LAW-PANELGEN-01",
+      "to": "registry",
+      "kind": "registered_in"
+    },
+    {
+      "from": "LAW-PANELGEN-02",
+      "to": "pack-panel-uiux",
+      "kind": "executed_by"
+    },
+    {
+      "from": "LAW-PANELGEN-02",
+      "to": "registry",
+      "kind": "registered_in"
+    },
+    {
+      "from": "LAW-PANELGEN-03",
+      "to": "pack-panel-uiux",
+      "kind": "executed_by"
+    },
+    {
+      "from": "LAW-PANELGEN-03",
+      "to": "registry",
+      "kind": "registered_in"
+    },
+    {
+      "from": "LAW-PANELGEN-04",
+      "to": "pack-panel-uiux",
+      "kind": "executed_by"
+    },
+    {
+      "from": "LAW-PANELGEN-04",
+      "to": "registry",
+      "kind": "registered_in"
+    },
+    {
+      "from": "LAW-PANELGEN-05",
+      "to": "pack-panel-uiux",
+      "kind": "executed_by"
+    },
+    {
+      "from": "LAW-PANELGEN-05",
+      "to": "registry",
+      "kind": "registered_in"
+    },
+    {
+      "from": "LAW-PANELGEN-06",
+      "to": "pack-panel-uiux",
+      "kind": "executed_by"
+    },
+    {
+      "from": "LAW-PANELGEN-06",
+      "to": "registry",
+      "kind": "registered_in"
+    },
+    {
+      "from": "LAW-PANELGEN-07",
+      "to": "pack-panel-uiux",
+      "kind": "executed_by"
+    },
+    {
+      "from": "LAW-PANELGEN-07",
+      "to": "registry",
+      "kind": "registered_in"
+    },
+    {
+      "from": "LAW-PANELGEN-08",
+      "to": "pack-panel-uiux",
+      "kind": "executed_by"
+    },
+    {
+      "from": "LAW-PANELGEN-08",
+      "to": "registry",
+      "kind": "registered_in"
+    },
+    {
+      "from": "LAW-PANELGEN-09",
+      "to": "pack-panel-uiux",
+      "kind": "executed_by"
+    },
+    {
+      "from": "LAW-PANELGEN-09",
+      "to": "registry",
+      "kind": "registered_in"
+    },
+    {
+      "from": "LAW-PANELGEN-10",
+      "to": "pack-panel-uiux",
+      "kind": "executed_by"
+    },
+    {
+      "from": "LAW-PANELGEN-10",
+      "to": "registry",
+      "kind": "registered_in"
+    },
+    {
+      "from": "LAW-PANELGEN-11",
+      "to": "pack-panel-uiux",
+      "kind": "executed_by"
+    },
+    {
+      "from": "LAW-PANELGEN-11",
+      "to": "registry",
+      "kind": "registered_in"
+    },
+    {
+      "from": "LAW-PANELGEN-12",
+      "to": "pack-panel-uiux",
+      "kind": "executed_by"
+    },
+    {
+      "from": "LAW-PANELGEN-12",
+      "to": "registry",
+      "kind": "registered_in"
+    },
+    {
+      "from": "LAW-PANELGEN-13",
+      "to": "pack-panel-uiux",
+      "kind": "executed_by"
+    },
+    {
+      "from": "LAW-PANELGEN-13",
+      "to": "registry",
+      "kind": "registered_in"
+    },
+    {
+      "from": "LAW-PANELGEN-14",
+      "to": "pack-panel-uiux",
+      "kind": "executed_by"
+    },
+    {
+      "from": "LAW-PANELGEN-14",
+      "to": "registry",
+      "kind": "registered_in"
+    },
+    {
+      "from": "LAW-PANELGEN-15",
+      "to": "pack-panel-uiux",
+      "kind": "executed_by"
+    },
+    {
+      "from": "LAW-PANELGEN-15",
+      "to": "registry",
+      "kind": "registered_in"
+    },
+    {
+      "from": "LAW-PANELGEN-16",
+      "to": "pack-panel-uiux",
+      "kind": "executed_by"
+    },
+    {
+      "from": "LAW-PANELGEN-16",
+      "to": "registry",
+      "kind": "registered_in"
+    },
+    {
+      "from": "LAW-PANELGEN-17",
+      "to": "pack-panel-uiux",
+      "kind": "executed_by"
+    },
+    {
+      "from": "LAW-PANELGEN-17",
+      "to": "registry",
+      "kind": "registered_in"
+    },
+    {
+      "from": "LAW-PANELGEN-18",
+      "to": "pack-panel-uiux",
+      "kind": "executed_by"
+    },
+    {
+      "from": "LAW-PANELGEN-18",
+      "to": "registry",
+      "kind": "registered_in"
+    },
+    {
+      "from": "LAW-PANELGEN-19",
+      "to": "pack-panel-uiux",
+      "kind": "executed_by"
+    },
+    {
+      "from": "LAW-PANELGEN-19",
+      "to": "registry",
+      "kind": "registered_in"
+    },
+    {
+      "from": "LAW-PANELGEN-20",
+      "to": "pack-panel-uiux",
+      "kind": "executed_by"
+    },
+    {
+      "from": "LAW-PANELGEN-20",
+      "to": "registry",
+      "kind": "registered_in"
+    },
+    {
+      "from": "LAW-PANELGEN-21",
+      "to": "pack-panel-uiux",
+      "kind": "executed_by"
+    },
+    {
+      "from": "LAW-PANELGEN-21",
+      "to": "registry",
+      "kind": "registered_in"
+    },
+    {
+      "from": "LAW-PANELGEN-22",
+      "to": "pack-panel-uiux",
+      "kind": "executed_by"
+    },
+    {
+      "from": "LAW-PANELGEN-22",
+      "to": "registry",
+      "kind": "registered_in"
+    },
+    {
+      "from": "LAW-PANELGEN-23",
+      "to": "pack-panel-uiux",
+      "kind": "executed_by"
+    },
+    {
+      "from": "LAW-PANELGEN-23",
+      "to": "registry",
+      "kind": "registered_in"
+    },
+    {
+      "from": "LAW-PANELGEN-24",
+      "to": "pack-panel-uiux",
+      "kind": "executed_by"
+    },
+    {
+      "from": "LAW-PANELGEN-24",
+      "to": "registry",
+      "kind": "registered_in"
+    },
+    {
+      "from": "LAW-PANELGEN-25",
+      "to": "pack-panel-uiux",
+      "kind": "executed_by"
+    },
+    {
+      "from": "LAW-PANELGEN-25",
+      "to": "registry",
+      "kind": "registered_in"
+    },
+    {
+      "from": "LAW-SEC-01",
+      "to": "pack-specialists",
+      "kind": "executed_by"
+    },
+    {
+      "from": "LAW-SEC-01",
+      "to": "registry",
+      "kind": "registered_in"
+    },
+    {
+      "from": "LAW-SEC-02",
+      "to": "pack-specialists",
+      "kind": "executed_by"
+    },
+    {
+      "from": "LAW-SEC-02",
+      "to": "registry",
+      "kind": "registered_in"
+    },
     {
       "from": "pack-board",
       "to": "registry",
@@ -59,6 +1142,11 @@
     },
     {
       "from": "pack-court",
+      "to": "registry",
+      "kind": "reads"
+    },
+    {
+      "from": "pack-database-security",
       "to": "registry",
       "kind": "reads"
     },
@@ -74,6 +1162,11 @@
     },
     {
       "from": "pack-models",
+      "to": "registry",
+      "kind": "reads"
+    },
+    {
+      "from": "pack-panel-uiux",
       "to": "registry",
       "kind": "reads"
     },
@@ -99,9 +1192,9 @@
     }
   ],
   "counts": {
-    "nodes": 10,
-    "edges": 9,
-    "laws": 0,
-    "skills": 9
+    "nodes": 67,
+    "edges": 106,
+    "laws": 55,
+    "skills": 11
   }
 }
