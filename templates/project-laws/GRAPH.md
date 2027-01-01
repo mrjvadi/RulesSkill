@@ -1,9 +1,9 @@
 # گراف پروژه
 
-- گره: 90
-- قانون: 77
+- گره: 93
+- قانون: 80
 - اسکیل: 12
-- یال: 138
+- یال: 141
 
 ## گره‌ها
 - `LAW-BOTUI-01` (law) — دکمه مسیر اصلی، دستور میانبر حرفه‌ای — Buttons are the main path, commands a pro shortcut
@@ -47,6 +47,9 @@
 - `LAW-GEN-17` (law) — رأی گروهی با فکر و کار روی هر رأی — Group voting with deliberation on every vote
 - `LAW-GEN-18` (law) — گزارش لحظه‌به‌لحظه با منابع مصرفی — Moment-by-moment reports with resource use
 - `LAW-GEN-19` (law) — گراف دسته‌بندی‌شده با نشان و drag and drop — Grouped graph with markers and drag and drop
+- `LAW-GEN-20` (law) — سقف زمان و busy و خطای هر عملیات — Time cap, busy state and error for every operation
+- `LAW-GEN-21` (law) — زبان انتخابی در همه سطح‌ها می‌ماند — The chosen language stays on every surface
+- `LAW-GEN-22` (law) — گزارش هر پروژه در چت خودش — Each project report in its own chat
 - `LAW-PANELGEN-01` (law) — کامپوننت واقعی، نه لایه نام‌گذاری — Real components, not a naming layer
 - `LAW-PANELGEN-02` (law) — انیمیشن با Motion برای همه — Motion animation for everyone
 - `LAW-PANELGEN-03` (law) — صفحه کامل نه پاپ‌آپ — Full page not popup

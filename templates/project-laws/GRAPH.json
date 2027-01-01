@@ -411,6 +411,36 @@
       "source": "laws/GENERAL-LAWS.md"
     },
     {
+      "id": "LAW-GEN-20",
+      "kind": "law",
+      "title": "سقف زمان و busy و خطای هر عملیات — Time cap, busy state and error for every operation",
+      "title_fa": "سقف زمان و busy و خطای هر عملیات",
+      "title_en": "Time cap, busy state and error for every operation",
+      "keywords": "سقف زمان کلیک عملیات، busy ارسال دوباره، پیام خطای عملیات | operation time cap click, busy resend prevention, operation error message",
+      "status": "approved",
+      "source": "laws/GENERAL-LAWS.md"
+    },
+    {
+      "id": "LAW-GEN-21",
+      "kind": "law",
+      "title": "زبان انتخابی در همه سطح‌ها می‌ماند — The chosen language stays on every surface",
+      "title_fa": "زبان انتخابی در همه سطح‌ها می‌ماند",
+      "title_en": "The chosen language stays on every surface",
+      "keywords": "زبان انتخابی همه سطح ها، زبان ثابت ربات پنل | chosen language every surface, language stays bot panel",
+      "status": "approved",
+      "source": "laws/GENERAL-LAWS.md"
+    },
+    {
+      "id": "LAW-GEN-22",
+      "kind": "law",
+      "title": "گزارش هر پروژه در چت خودش — Each project report in its own chat",
+      "title_fa": "گزارش هر پروژه در چت خودش",
+      "title_en": "Each project report in its own chat",
+      "keywords": "گزارش جدا هر پروژه، چت خودش قاطی نشود | separate report each project, own chat never mixed",
+      "status": "approved",
+      "source": "laws/GENERAL-LAWS.md"
+    },
+    {
       "id": "LAW-PANELGEN-01",
       "kind": "law",
       "title": "کامپوننت واقعی، نه لایه نام‌گذاری — Real components, not a naming layer",
@@ -1160,6 +1190,21 @@
       "kind": "registered_in"
     },
     {
+      "from": "LAW-GEN-20",
+      "to": "registry",
+      "kind": "registered_in"
+    },
+    {
+      "from": "LAW-GEN-21",
+      "to": "registry",
+      "kind": "registered_in"
+    },
+    {
+      "from": "LAW-GEN-22",
+      "to": "registry",
+      "kind": "registered_in"
+    },
+    {
       "from": "LAW-PANELGEN-01",
       "to": "pack-panel-uiux",
       "kind": "executed_by"
@@ -1581,9 +1626,9 @@
     }
   ],
   "counts": {
-    "nodes": 90,
-    "edges": 138,
-    "laws": 77,
+    "nodes": 93,
+    "edges": 141,
+    "laws": 80,
     "skills": 12
   }
 }

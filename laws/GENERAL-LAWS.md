@@ -156,3 +156,27 @@ This file is the shared base. Project-specific laws live in that project's repos
 
 ## Where project-specific laws live
 Template: `templates/project-laws/LAWS.md` — id `LAW-<PROJECT>-<AREA>-NN`, scope, English law text and explanation, where each part lives, explicit exceptions, tests and evidence. Reports stay in the user's language.
+
+## LAW-GEN-20 — سقف زمان و busy و خطای هر عملیات — Time cap, busy state and error for every operation
+- Keywords: سقف زمان کلیک عملیات، busy ارسال دوباره، پیام خطای عملیات | operation time cap click, busy resend prevention, operation error message
+- Scope: Every click, button, command, request and long operation in every interface.
+- Rule (EN): Every operation has a time cap and timeout, shows a busy state while running and blocks resend or double-tap until it finishes, and ends with a clear success or a specific error message with a recovery path. A frozen click, a silent hang, a generic wrong error and an operation that can be fired twice are defects; one slow operation never locks unrelated clicks.
+- Explanation: Users judge a product by whether every tap answers, and an unanswered tap reads as broken.
+- Exception: None.
+- Test: Slow, failing and double-tapped operations each show busy, stop at the cap, name the real error and apply once.
+
+## LAW-GEN-21 — زبان انتخابی در همه سطح‌ها می‌ماند — The chosen language stays on every surface
+- Keywords: زبان انتخابی همه سطح ها، زبان ثابت ربات پنل | chosen language every surface, language stays bot panel
+- Scope: Every bot, panel, page, message, notification and sub-surface.
+- Rule (EN): The language the user chose stays the same on every surface: bot, panel, sub-panel, notification, error and confirmation, before and after login, with no surface silently falling back to another language. Switching language changes every surface at once and digits stay English 123 in every language.
+- Explanation: One surface in another language breaks trust that the product knows the user.
+- Exception: None.
+- Test: Choose each language and walk every surface including errors and notifications; no mixed-language screen.
+
+## LAW-GEN-22 — گزارش هر پروژه در چت خودش — Each project report in its own chat
+- Keywords: گزارش جدا هر پروژه، چت خودش قاطی نشود | separate report each project, own chat never mixed
+- Scope: Every project, team and specialist report.
+- Rule (EN): Each project has its own chat and its reports, decisions and files stay in that chat; reports from different projects are never mixed, moved to another chat or read into the wrong project. Before reading a report, check which project it belongs to and report only that project's report in the place the user currently is.
+- Explanation: Mixed reports make the user re-sort work the system should have kept apart.
+- Exception: Only when the user explicitly asks to move or combine.
+- Test: Reports for 2 projects arrive; each appears only in its own chat with no cross-reading.
