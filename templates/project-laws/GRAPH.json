@@ -1,6 +1,86 @@
 {
   "nodes": [
     {
+      "id": "LAW-BOTUI-01",
+      "kind": "law",
+      "title": "دکمه مسیر اصلی، دستور میانبر حرفه‌ای — Buttons are the main path, commands a pro shortcut",
+      "title_fa": "دکمه مسیر اصلی، دستور میانبر حرفه‌ای",
+      "title_en": "Buttons are the main path, commands a pro shortcut",
+      "keywords": "دکمه ربات مسیر اصلی، دستور متنی میانبر | bot buttons main path, text command shortcut",
+      "status": "approved",
+      "source": "laws/BOT-UI-LAWS.md"
+    },
+    {
+      "id": "LAW-BOTUI-02",
+      "kind": "law",
+      "title": "متن و دکمه با متخصص و دادگاه — Text and buttons by specialists and court",
+      "title_fa": "متن و دکمه با متخصص و دادگاه",
+      "title_en": "Text and buttons by specialists and court",
+      "keywords": "متن و دکمه ربات دادگاه، متخصص متن دکمه | bot text button court, text button specialists",
+      "status": "approved",
+      "source": "laws/BOT-UI-LAWS.md"
+    },
+    {
+      "id": "LAW-BOTUI-03",
+      "kind": "law",
+      "title": "چیدمان دکمه و برگشت همیشه — Button layout and always a way back",
+      "title_fa": "چیدمان دکمه و برگشت همیشه",
+      "title_en": "Button layout and always a way back",
+      "keywords": "چیدمان دکمه ربات، دکمه برگشت خانه | bot button layout, back home button",
+      "status": "approved",
+      "source": "laws/BOT-UI-LAWS.md"
+    },
+    {
+      "id": "LAW-BOTUI-04",
+      "kind": "law",
+      "title": "ویرایش پیام یا پیام تازه با قانون — Edit versus new message by rule",
+      "title_fa": "ویرایش پیام یا پیام تازه با قانون",
+      "title_en": "Edit versus new message by rule",
+      "keywords": "ویرایش پیام ربات، پیام تازه یا ویرایش | bot edit message, edit versus new message",
+      "status": "approved",
+      "source": "laws/BOT-UI-LAWS.md"
+    },
+    {
+      "id": "LAW-BOTUI-05",
+      "kind": "law",
+      "title": "دکمه قدیمی بی‌اثر و callback امن — Stale buttons inert, safe callbacks",
+      "title_fa": "دکمه قدیمی بی‌اثر و callback امن",
+      "title_en": "Stale buttons inert, safe callbacks",
+      "keywords": "دکمه قدیمی ربات، callback امن جعل | stale bot button, safe callback forgery",
+      "status": "approved",
+      "source": "laws/BOT-UI-LAWS.md"
+    },
+    {
+      "id": "LAW-BOTUI-06",
+      "kind": "law",
+      "title": "چندزبانه و رقم انگلیسی در ربات — Multilingual bots, English digits",
+      "title_fa": "چندزبانه و رقم انگلیسی در ربات",
+      "title_en": "Multilingual bots, English digits",
+      "keywords": "ربات چندزبانه، رقم انگلیسی دکمه | multilingual bot, english digits buttons",
+      "status": "approved",
+      "source": "laws/BOT-UI-LAWS.md"
+    },
+    {
+      "id": "LAW-BOTUI-07",
+      "kind": "law",
+      "title": "حالت‌ها و خطای روشن در ربات — Clear states and errors in bots",
+      "title_fa": "حالت‌ها و خطای روشن در ربات",
+      "title_en": "Clear states and errors in bots",
+      "keywords": "حالت خالی خطا ربات، پیام خطای روشن | bot empty error states, clear error message",
+      "status": "approved",
+      "source": "laws/BOT-UI-LAWS.md"
+    },
+    {
+      "id": "LAW-BOTUI-08",
+      "kind": "law",
+      "title": "سفر کامل ربات قبل از تحویل — Full bot journey before delivery",
+      "title_fa": "سفر کامل ربات قبل از تحویل",
+      "title_en": "Full bot journey before delivery",
+      "keywords": "سفر کامل ربات، تست دکمه ها قبل تحویل | full bot journey, button test before delivery",
+      "status": "approved",
+      "source": "laws/BOT-UI-LAWS.md"
+    },
+    {
       "id": "LAW-DBSEC-01",
       "kind": "law",
       "title": "بررسی امنیتی دیتابیس قبل از تحویل — Database security review before delivery",
@@ -619,6 +699,15 @@
       "source": "skills/pack-board/SKILL.md"
     },
     {
+      "id": "pack-bot-ui",
+      "kind": "skill",
+      "title": "pack-bot-ui",
+      "title_fa": "قوانین UI و دکمه هر ربات چت: دکمه مسیر اصلی و دستور میانبر حرفه‌ای، متن و دکمه با متخصص و دادگاه، چیدمان و برگشت همیشه، ویرایش پیام یا پیام تازه با قانون، دکمه قدیمی بی‌اثر و callback امن، چندزبانه با رقم انگلیسی، حالت‌های روشن و سفر کامل قبل از تحویل.",
+      "title_en": "",
+      "keywords": "قوانین UI و دکمه هر ربات چت: دکمه مسیر اصلی و دستور میانبر حرفه‌ای، متن و دکمه با متخصص و دادگاه، چیدمان و برگشت همیشه، ویرایش پیام یا پیام تازه با قانون، دکمه قدیمی بی‌اثر و callback امن، چندزبانه با رقم انگلیسی، حالت‌های روشن و سفر کامل قبل از تحویل.",
+      "source": "skills/pack-bot-ui/SKILL.md"
+    },
+    {
       "id": "pack-court",
       "kind": "skill",
       "title": "pack-court",
@@ -710,6 +799,46 @@
     }
   ],
   "edges": [
+    {
+      "from": "LAW-BOTUI-01",
+      "to": "registry",
+      "kind": "registered_in"
+    },
+    {
+      "from": "LAW-BOTUI-02",
+      "to": "registry",
+      "kind": "registered_in"
+    },
+    {
+      "from": "LAW-BOTUI-03",
+      "to": "registry",
+      "kind": "registered_in"
+    },
+    {
+      "from": "LAW-BOTUI-04",
+      "to": "registry",
+      "kind": "registered_in"
+    },
+    {
+      "from": "LAW-BOTUI-05",
+      "to": "registry",
+      "kind": "registered_in"
+    },
+    {
+      "from": "LAW-BOTUI-06",
+      "to": "registry",
+      "kind": "registered_in"
+    },
+    {
+      "from": "LAW-BOTUI-07",
+      "to": "registry",
+      "kind": "registered_in"
+    },
+    {
+      "from": "LAW-BOTUI-08",
+      "to": "registry",
+      "kind": "registered_in"
+    },
     {
       "from": "LAW-DBSEC-01",
       "to": "pack-database-security",
@@ -1221,6 +1350,11 @@
       "kind": "reads"
     },
     {
+      "from": "pack-bot-ui",
+      "to": "registry",
+      "kind": "reads"
+    },
+    {
       "from": "pack-court",
       "to": "registry",
       "kind": "reads"
@@ -1272,9 +1406,9 @@
     }
   ],
   "counts": {
-    "nodes": 72,
-    "edges": 112,
-    "laws": 60,
-    "skills": 11
+    "nodes": 81,
+    "edges": 121,
+    "laws": 68,
+    "skills": 12
   }
 }

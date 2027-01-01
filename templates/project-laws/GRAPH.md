@@ -1,11 +1,19 @@
 # گراف پروژه
 
-- گره: 72
-- قانون: 60
-- اسکیل: 11
-- یال: 112
+- گره: 81
+- قانون: 68
+- اسکیل: 12
+- یال: 121
 
 ## گره‌ها
+- `LAW-BOTUI-01` (law) — دکمه مسیر اصلی، دستور میانبر حرفه‌ای — Buttons are the main path, commands a pro shortcut
+- `LAW-BOTUI-02` (law) — متن و دکمه با متخصص و دادگاه — Text and buttons by specialists and court
+- `LAW-BOTUI-03` (law) — چیدمان دکمه و برگشت همیشه — Button layout and always a way back
+- `LAW-BOTUI-04` (law) — ویرایش پیام یا پیام تازه با قانون — Edit versus new message by rule
+- `LAW-BOTUI-05` (law) — دکمه قدیمی بی‌اثر و callback امن — Stale buttons inert, safe callbacks
+- `LAW-BOTUI-06` (law) — چندزبانه و رقم انگلیسی در ربات — Multilingual bots, English digits
+- `LAW-BOTUI-07` (law) — حالت‌ها و خطای روشن در ربات — Clear states and errors in bots
+- `LAW-BOTUI-08` (law) — سفر کامل ربات قبل از تحویل — Full bot journey before delivery
 - `LAW-DBSEC-01` (law) — بررسی امنیتی دیتابیس قبل از تحویل — Database security review before delivery
 - `LAW-DBSEC-02` (law) — تزریق SQL و جدایی مستاجر — SQL injection tenant isolation
 - `LAW-DBSEC-03` (law) — کمترین دسترسی و جدا بودن نقش‌ها — Least privilege and separate roles
@@ -68,6 +76,7 @@
 - `LAW-SEC-02` (law) — تست منفی امنیتی و دروازه P0 — Security negative tests and the P0 gate
 - `registry` (registry) — registry
 - `pack-board` (skill) — pack-board
+- `pack-bot-ui` (skill) — pack-bot-ui
 - `pack-court` (skill) — pack-court
 - `pack-database-security` (skill) — pack-database-security
 - `pack-graph` (skill) — pack-graph

@@ -21,6 +21,7 @@
 - `skills/pack-project-onboarding/` — گرفتن پروژه تازه با این بسته
 - `skills/pack-models/` — مدل ربات، وب/پنل، بک‌اند و پروژه کامل
 - `skills/pack-panel-uiux/` — ساخت هر پنل وب/موبایل/داشبورد/کنسول مشتری با قوانین سخت UI/UX
+- `skills/pack-bot-ui/` — ساخت UI و دکمه هر ربات چت با قوانین متن و دکمه
 - `skills/pack-database-security/` — بررسی امنیتی SQL و دیتابیس با متخصص امنیت و متخصص دیتابیس
 - `templates/project-laws/` — قالب خالی رجیستری قوانین و گراف هر پروژه
 - `templates/reports/` — قالب گزارش منشی، دادگاه، بازرس و تصمیم مالک
@@ -31,7 +32,7 @@
 
 1. `laws/GENERAL-LAWS.md` و `laws/FILE-PACKAGE-LAWS.md` و `laws/SECURITY-LAWS.md` و برای پنل `laws/PANEL-UIUX-LAWS.md` و برای دیتابیس `laws/DATABASE-SECURITY-LAWS.md`
 2. `skills/pack-rules/SKILL.md` و `skills/pack-graph/SKILL.md`
-3. مدل پروژه از `skills/pack-models/SKILL.md` و برای پنل `skills/pack-panel-uiux/SKILL.md` و برای دیتابیس `skills/pack-database-security/SKILL.md`
+3. مدل پروژه از `skills/pack-models/SKILL.md` و برای پنل `skills/pack-panel-uiux/SKILL.md` و برای ربات `skills/pack-bot-ui/SKILL.md` و برای دیتابیس `skills/pack-database-security/SKILL.md`
 4. منشی‌ها، دادگاه، هیئت مدیره، متخصص‌ها و بازرس به ترتیب کار
 
 ## ساخت گراف قالب

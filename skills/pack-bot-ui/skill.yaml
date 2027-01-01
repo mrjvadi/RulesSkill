@@ -1,0 +1,5 @@
+name: "pack_bot_ui"
+title: "pack-bot-ui — قوانین UI و دکمه ربات"
+description: "ساخت UI هر ربات چت: دکمه مسیر اصلی، متن و دکمه با متخصص و دادگاه، چیدمان و برگشت، ویرایش یا پیام تازه، دکمه قدیمی بی‌اثر، چندزبانه و سفر کامل."
+category: "Creation"
+include_in_prompt: true
