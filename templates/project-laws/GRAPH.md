@@ -1,9 +1,9 @@
 # گراف پروژه
 
-- گره: 86
-- قانون: 73
+- گره: 90
+- قانون: 77
 - اسکیل: 12
-- یال: 130
+- یال: 138
 
 ## گره‌ها
 - `LAW-BOTUI-01` (law) — دکمه مسیر اصلی، دستور میانبر حرفه‌ای — Buttons are the main path, commands a pro shortcut
@@ -79,6 +79,10 @@
 - `LAW-SEC-04` (law) — ارجاع تک‌مصرف کوتاه‌عمر برای استریم — Single-use short-lived stream references
 - `LAW-SEC-05` (law) — هویت فقط از پاکت امضاشده — Identity only from the signed envelope
 - `LAW-SEC-06` (law) — instance_id در همه رکوردها — instance_id on every record
+- `LAW-SEC-07` (law) — رضایت 2 طرف برای اتصال دوباره و اشتراک عمومی — Two-sided consent for reconnection and public sharing
+- `LAW-SEC-08` (law) — hash و انقضا و سقف به جای متن خام — Hash, expiry and cap instead of raw text
+- `LAW-SEC-09` (law) — idempotency رویداد و ارسال تکراری — Event and send idempotency
+- `LAW-SEC-10` (law) — حافظه گروه و پیوی جدا — Group and private memory stay separate
 - `registry` (registry) — registry
 - `pack-board` (skill) — pack-board
 - `pack-bot-ui` (skill) — pack-bot-ui

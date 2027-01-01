@@ -73,3 +73,35 @@ These laws cover every project and all its parts and depend on no specific proje
 - Explanation: Isolation that depends on the interface hiding rows is not isolation.
 - Exception: Truly global reference data, named explicitly in the law registry with no user data.
 - Test: Two-instance negative tests prove cross-instance read, write and delete all fail.
+
+## LAW-SEC-07 — رضایت 2 طرف برای اتصال دوباره و اشتراک عمومی — Two-sided consent for reconnection and public sharing
+- Keywords: رضایت دو طرف اتصال دوباره، اشتراک عمومی رضایت | two-sided consent reconnection, public sharing consent
+- Scope: Every reconnection, continuation, undo of an ending and public sharing between 2 people.
+- Rule (EN): Reconnecting 2 people, continuing after an ending, undoing an ending and sharing anything publicly require the explicit consent of both sides, requested and accepted separately; one side can never reconnect, continue or publish alone, silence is not consent, and block, report and exit stay free and immediate. Consent defaults off and can be withdrawn.
+- Explanation: One-sided reconnection and publishing turn a private interaction into exposure the other side never chose.
+- Exception: None.
+- Test: One-sided, silent and withdrawn-consent attempts all fail; both-sided acceptance succeeds once.
+
+## LAW-SEC-08 — hash و انقضا و سقف به جای متن خام — Hash, expiry and cap instead of raw text
+- Keywords: hash انقضا سقف داده نگهداری، متن خام ممنوع | retained data hash expiry cap, no raw text
+- Scope: Every retained code, link, token, dedupe key and sensitive value.
+- Rule (EN): Retained sensitive values are stored only as a hash, never as raw text, with an expiry and a size or count cap enforced by the system; expired entries are deleted by rule, not by hand. A store that keeps raw codes, links or tokens, or grows without expiry and cap, is a defect.
+- Explanation: What is not stored raw cannot leak raw, and unbounded retention turns a helper table into a liability.
+- Exception: None.
+- Test: Inspect storage for raw values, prove expiry deletion and cap enforcement at the limit.
+
+## LAW-SEC-09 — idempotency رویداد و ارسال تکراری — Event and send idempotency
+- Keywords: idempotency رویداد ارسال تکراری، دوباره اجرا نشود | event send idempotency, never apply twice
+- Scope: Every event, message send, charge, grant and state change that can be retried or replayed.
+- Rule (EN): Every event and send carries a stable idempotency key; retries, replays and duplicate deliveries return the first result and never apply, charge, grant or send twice. The key is enforced by a uniqueness constraint, not by timing or memory.
+- Explanation: Networks retry; without idempotency every retry is a second real action.
+- Exception: None.
+- Test: Duplicate and concurrent deliveries produce exactly 1 effect and the same result.
+
+## LAW-SEC-10 — حافظه گروه و پیوی جدا — Group and private memory stay separate
+- Keywords: حافظه گروه پیوی جدا، کلید حافظه چت | group private memory separate, memory key includes chat
+- Scope: Every agent, bot and assistant memory across group and private chats.
+- Rule (EN): Memory is keyed by chat as well as user: what is said in a group never enters private memory and private facts never surface in a group, even for the same user. Cross-chat recall happens only when the user explicitly asks in that chat, and the boundary is enforced in the memory key, not in the prompt.
+- Explanation: A shared memory key leaks private context into public rooms by design.
+- Exception: None.
+- Test: Say a fact in private, ask in group and prove it is absent; and the reverse.

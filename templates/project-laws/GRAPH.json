@@ -731,6 +731,46 @@
       "source": "laws/SECURITY-LAWS.md"
     },
     {
+      "id": "LAW-SEC-07",
+      "kind": "law",
+      "title": "رضایت 2 طرف برای اتصال دوباره و اشتراک عمومی — Two-sided consent for reconnection and public sharing",
+      "title_fa": "رضایت 2 طرف برای اتصال دوباره و اشتراک عمومی",
+      "title_en": "Two-sided consent for reconnection and public sharing",
+      "keywords": "رضایت دو طرف اتصال دوباره، اشتراک عمومی رضایت | two-sided consent reconnection, public sharing consent",
+      "status": "approved",
+      "source": "laws/SECURITY-LAWS.md"
+    },
+    {
+      "id": "LAW-SEC-08",
+      "kind": "law",
+      "title": "hash و انقضا و سقف به جای متن خام — Hash, expiry and cap instead of raw text",
+      "title_fa": "hash و انقضا و سقف به جای متن خام",
+      "title_en": "Hash, expiry and cap instead of raw text",
+      "keywords": "hash انقضا سقف داده نگهداری، متن خام ممنوع | retained data hash expiry cap, no raw text",
+      "status": "approved",
+      "source": "laws/SECURITY-LAWS.md"
+    },
+    {
+      "id": "LAW-SEC-09",
+      "kind": "law",
+      "title": "idempotency رویداد و ارسال تکراری — Event and send idempotency",
+      "title_fa": "idempotency رویداد و ارسال تکراری",
+      "title_en": "Event and send idempotency",
+      "keywords": "idempotency رویداد ارسال تکراری، دوباره اجرا نشود | event send idempotency, never apply twice",
+      "status": "approved",
+      "source": "laws/SECURITY-LAWS.md"
+    },
+    {
+      "id": "LAW-SEC-10",
+      "kind": "law",
+      "title": "حافظه گروه و پیوی جدا — Group and private memory stay separate",
+      "title_fa": "حافظه گروه و پیوی جدا",
+      "title_en": "Group and private memory stay separate",
+      "keywords": "حافظه گروه پیوی جدا، کلید حافظه چت | group private memory separate, memory key includes chat",
+      "status": "approved",
+      "source": "laws/SECURITY-LAWS.md"
+    },
+    {
       "id": "registry",
       "kind": "registry",
       "title": "registry",
@@ -1440,6 +1480,46 @@
       "kind": "registered_in"
     },
     {
+      "from": "LAW-SEC-07",
+      "to": "pack-specialists",
+      "kind": "executed_by"
+    },
+    {
+      "from": "LAW-SEC-07",
+      "to": "registry",
+      "kind": "registered_in"
+    },
+    {
+      "from": "LAW-SEC-08",
+      "to": "pack-specialists",
+      "kind": "executed_by"
+    },
+    {
+      "from": "LAW-SEC-08",
+      "to": "registry",
+      "kind": "registered_in"
+    },
+    {
+      "from": "LAW-SEC-09",
+      "to": "pack-specialists",
+      "kind": "executed_by"
+    },
+    {
+      "from": "LAW-SEC-09",
+      "to": "registry",
+      "kind": "registered_in"
+    },
+    {
+      "from": "LAW-SEC-10",
+      "to": "pack-specialists",
+      "kind": "executed_by"
+    },
+    {
+      "from": "LAW-SEC-10",
+      "to": "registry",
+      "kind": "registered_in"
+    },
+    {
       "from": "pack-board",
       "to": "registry",
       "kind": "reads"
@@ -1501,9 +1581,9 @@
     }
   ],
   "counts": {
-    "nodes": 86,
-    "edges": 130,
-    "laws": 73,
+    "nodes": 90,
+    "edges": 138,
+    "laws": 77,
     "skills": 12
   }
 }
