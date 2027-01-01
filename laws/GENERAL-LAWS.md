@@ -138,5 +138,21 @@ This file is the shared base. Project-specific laws live in that project's repos
 - Exception: None.
 - Test: The ruling shows every vote with its explanation, the examination of each negative vote and better-way suggestion, and what changed; a ruling with unexplained or ignored votes is returned.
 
+## LAW-GEN-18 — گزارش لحظه‌به‌لحظه با منابع مصرفی — Moment-by-moment reports with resource use
+- Keywords: گزارش لحظه به لحظه، منابع مصرفی گزارش | moment by moment reports, resource use in reports
+- Rule (EN): Whoever is given work reports moment by moment as it happens, not only at stages or at the end, so the owner hears what was done as it is done. Every report states the resources consumed where they apply: time, CPU, RAM, disk and network, with English digits. Reports of different projects are never mixed: only the report of the project and place currently being discussed is given, and a new report is announced at once and read only with the owner's approval.
+- Explanation: Silence reads as stuck. Moment-by-moment reporting with resource use keeps the owner in control of progress and cost.
+- Scope: Every task given to anyone, in every project.
+- Exception: None.
+- Test: The work record shows moment-by-moment reports with resource use; a report delivered only at the end, or mixed with another project's report, is returned.
+
+## LAW-GEN-19 — گراف دسته‌بندی‌شده با نشان و drag and drop — Grouped graph with markers and drag and drop
+- Keywords: گراف دسته بندی نشان، درگ اند دراپ گره، موارد مرتبط کنار هم | grouped graph markers, drag and drop nodes, related items side by side
+- Rule (EN): A graph view never scatters opaque codes across the page. Related items stand side by side in named groups, each group with a clear marker, icon and colour, the human title large and the code small underneath. Selecting an item shows its related items together with their markers. Nodes can be dragged and dropped with finger or mouse and their connection lines follow; a plain tap or click opens the details. Search works in Persian and English and finds the governing law and its code together. Animation follows the Motion law and numbers use English digits.
+- Explanation: The graph exists so a person understands the system at a glance; grouping, markers and direct manipulation make relationships visible instead of hiding them behind codes.
+- Scope: Every graph, map and relationship view in every project.
+- Exception: None.
+- Test: On phone and desktop, groups and markers are clear, a node drags with its lines following, tap opens details with related items together, and fa/en search returns the right law first.
+
 ## Where project-specific laws live
 Template: `templates/project-laws/LAWS.md` — id `LAW-<PROJECT>-<AREA>-NN`, scope, English law text and explanation, where each part lives, explicit exceptions, tests and evidence. Reports stay in the user's language.

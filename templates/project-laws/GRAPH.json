@@ -301,6 +301,26 @@
       "source": "laws/GENERAL-LAWS.md"
     },
     {
+      "id": "LAW-GEN-18",
+      "kind": "law",
+      "title": "گزارش لحظه‌به‌لحظه با منابع مصرفی — Moment-by-moment reports with resource use",
+      "title_fa": "گزارش لحظه‌به‌لحظه با منابع مصرفی",
+      "title_en": "Moment-by-moment reports with resource use",
+      "keywords": "گزارش لحظه به لحظه، منابع مصرفی گزارش | moment by moment reports, resource use in reports",
+      "status": "approved",
+      "source": "laws/GENERAL-LAWS.md"
+    },
+    {
+      "id": "LAW-GEN-19",
+      "kind": "law",
+      "title": "گراف دسته‌بندی‌شده با نشان و drag and drop — Grouped graph with markers and drag and drop",
+      "title_fa": "گراف دسته‌بندی‌شده با نشان و drag and drop",
+      "title_en": "Grouped graph with markers and drag and drop",
+      "keywords": "گراف دسته بندی نشان، درگ اند دراپ گره، موارد مرتبط کنار هم | grouped graph markers, drag and drop nodes, related items side by side",
+      "status": "approved",
+      "source": "laws/GENERAL-LAWS.md"
+    },
+    {
       "id": "LAW-PANELGEN-01",
       "kind": "law",
       "title": "کامپوننت واقعی، نه لایه نام‌گذاری — Real components, not a naming layer",
@@ -896,6 +916,16 @@
       "kind": "registered_in"
     },
     {
+      "from": "LAW-GEN-18",
+      "to": "registry",
+      "kind": "registered_in"
+    },
+    {
+      "from": "LAW-GEN-19",
+      "to": "registry",
+      "kind": "registered_in"
+    },
+    {
       "from": "LAW-PANELGEN-01",
       "to": "pack-panel-uiux",
       "kind": "executed_by"
@@ -1222,9 +1252,9 @@
     }
   ],
   "counts": {
-    "nodes": 69,
-    "edges": 108,
-    "laws": 57,
+    "nodes": 71,
+    "edges": 110,
+    "laws": 59,
     "skills": 11
   }
 }
