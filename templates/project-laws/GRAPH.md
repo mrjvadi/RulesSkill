@@ -1,9 +1,9 @@
 # گراف پروژه
 
-- گره: 81
-- قانون: 68
+- گره: 82
+- قانون: 69
 - اسکیل: 12
-- یال: 121
+- یال: 122
 
 ## گره‌ها
 - `LAW-BOTUI-01` (law) — دکمه مسیر اصلی، دستور میانبر حرفه‌ای — Buttons are the main path, commands a pro shortcut
@@ -14,6 +14,7 @@
 - `LAW-BOTUI-06` (law) — چندزبانه و رقم انگلیسی در ربات — Multilingual bots, English digits
 - `LAW-BOTUI-07` (law) — حالت‌ها و خطای روشن در ربات — Clear states and errors in bots
 - `LAW-BOTUI-08` (law) — سفر کامل ربات قبل از تحویل — Full bot journey before delivery
+- `LAW-BOTUI-09` (law) — نوشتن خوب و ایموجی یکدست — Good writing and one consistent emoji system
 - `LAW-DBSEC-01` (law) — بررسی امنیتی دیتابیس قبل از تحویل — Database security review before delivery
 - `LAW-DBSEC-02` (law) — تزریق SQL و جدایی مستاجر — SQL injection tenant isolation
 - `LAW-DBSEC-03` (law) — کمترین دسترسی و جدا بودن نقش‌ها — Least privilege and separate roles

@@ -63,3 +63,11 @@
 - Explanation: Button defects are found by walking, not by compiling.
 - Exception: None.
 - Test: Journey report per user level with evidence and zero dead buttons.
+
+## LAW-BOTUI-09 — نوشتن خوب و ایموجی یکدست — Good writing and one consistent emoji system
+- Keywords: نوشتن خوب ایموجی ربات، ایموجی پریمیوم یکدست، میکروکپی | good bot writing emoji, premium emoji consistent, microcopy
+- Scope: Every bot text, button, post and notification.
+- Rule (EN): Bot writing is short, warm and exact: title first, one idea per line, the action and its consequence clear, and no filler. Emoji form one consistent system: one custom or premium emoji pack across buttons, texts and posts, the same emoji always meaning the same thing, real custom-emoji ids resolved from the pack and never guessed, and an all-or-nothing fallback to plain emoji or text when the bot is not eligible, so a screen never mixes broken and working icons. Emoji support meaning and scanning; they never replace words, never spam a message, and destructive or money actions stay sober. Current platform behaviour is verified against the official documentation before relying on a capability, and external writing or emoji skills and catalogs are inspiration and lookup only, never copied source.
+- Explanation: Good microcopy with one emoji language makes a bot feel like one designed product instead of scattered messages.
+- Exception: None.
+- Test: Read every screen aloud for tone and length, check emoji meaning is consistent across buttons and texts, prove fallback with eligibility off, and verify ids come from the real pack.

@@ -81,6 +81,16 @@
       "source": "laws/BOT-UI-LAWS.md"
     },
     {
+      "id": "LAW-BOTUI-09",
+      "kind": "law",
+      "title": "نوشتن خوب و ایموجی یکدست — Good writing and one consistent emoji system",
+      "title_fa": "نوشتن خوب و ایموجی یکدست",
+      "title_en": "Good writing and one consistent emoji system",
+      "keywords": "نوشتن خوب ایموجی ربات، ایموجی پریمیوم یکدست، میکروکپی | good bot writing emoji, premium emoji consistent, microcopy",
+      "status": "approved",
+      "source": "laws/BOT-UI-LAWS.md"
+    },
+    {
       "id": "LAW-DBSEC-01",
       "kind": "law",
       "title": "بررسی امنیتی دیتابیس قبل از تحویل — Database security review before delivery",
@@ -840,6 +850,11 @@
       "kind": "registered_in"
     },
     {
+      "from": "LAW-BOTUI-09",
+      "to": "registry",
+      "kind": "registered_in"
+    },
+    {
       "from": "LAW-DBSEC-01",
       "to": "pack-database-security",
       "kind": "executed_by"
@@ -1406,9 +1421,9 @@
     }
   ],
   "counts": {
-    "nodes": 81,
-    "edges": 121,
-    "laws": 68,
+    "nodes": 82,
+    "edges": 122,
+    "laws": 69,
     "skills": 12
   }
 }
