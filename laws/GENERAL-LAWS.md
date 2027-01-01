@@ -130,5 +130,13 @@ This file is the shared base. Project-specific laws live in that project's repos
 - Exception: None.
 - Test: Every code change names its governing law ids; a change with no governing law, or code contradicting its law, is returned by the court and the inspector.
 
+## LAW-GEN-17 — رأی گروهی با فکر و کار روی هر رأی — Group voting with deliberation on every vote
+- Keywords: رأی گروهی، رای منفی با توضیح، فکر روی هر رای | group voting deliberation, negative vote explained, think about every vote
+- Rule (EN): Group voting is never just casting votes. Every vote, positive or negative, comes with its explanation, and the rest of the group must understand it, think about it and work on it. A negative vote is never ignored: its reason is stated, the others examine it, and if someone says doing something another way is better, everyone works on that suggestion and checks whether it truly becomes better before the ruling. A positive vote is likewise explained so the others understand what they are approving and think about it, not merely count it. The ruling records each explanation, what was examined, and what changed because of it; dissent is kept, never erased.
+- Explanation: A vote is the start of shared thinking, not the end of it. One person's objection or better idea improves the whole group's decision only when everyone works on it.
+- Scope: Every court, jury, board and group decision in every project.
+- Exception: None.
+- Test: The ruling shows every vote with its explanation, the examination of each negative vote and better-way suggestion, and what changed; a ruling with unexplained or ignored votes is returned.
+
 ## Where project-specific laws live
 Template: `templates/project-laws/LAWS.md` — id `LAW-<PROJECT>-<AREA>-NN`, scope, English law text and explanation, where each part lives, explicit exceptions, tests and evidence. Reports stay in the user's language.

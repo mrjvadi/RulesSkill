@@ -291,6 +291,16 @@
       "source": "laws/GENERAL-LAWS.md"
     },
     {
+      "id": "LAW-GEN-17",
+      "kind": "law",
+      "title": "رأی گروهی با فکر و کار روی هر رأی — Group voting with deliberation on every vote",
+      "title_fa": "رأی گروهی با فکر و کار روی هر رأی",
+      "title_en": "Group voting with deliberation on every vote",
+      "keywords": "رأی گروهی، رای منفی با توضیح، فکر روی هر رای | group voting deliberation, negative vote explained, think about every vote",
+      "status": "approved",
+      "source": "laws/GENERAL-LAWS.md"
+    },
+    {
       "id": "LAW-PANELGEN-01",
       "kind": "law",
       "title": "کامپوننت واقعی، نه لایه نام‌گذاری — Real components, not a naming layer",
@@ -881,6 +891,11 @@
       "kind": "registered_in"
     },
     {
+      "from": "LAW-GEN-17",
+      "to": "registry",
+      "kind": "registered_in"
+    },
+    {
       "from": "LAW-PANELGEN-01",
       "to": "pack-panel-uiux",
       "kind": "executed_by"
@@ -1207,9 +1222,9 @@
     }
   ],
   "counts": {
-    "nodes": 68,
-    "edges": 107,
-    "laws": 56,
+    "nodes": 69,
+    "edges": 108,
+    "laws": 57,
     "skills": 11
   }
 }
