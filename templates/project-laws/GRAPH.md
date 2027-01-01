@@ -1,9 +1,9 @@
 # گراف پروژه
 
-- گره: 71
-- قانون: 59
+- گره: 72
+- قانون: 60
 - اسکیل: 11
-- یال: 110
+- یال: 112
 
 ## گره‌ها
 - `LAW-DBSEC-01` (law) — بررسی امنیتی دیتابیس قبل از تحویل — Database security review before delivery
@@ -63,6 +63,7 @@
 - `LAW-PANELGEN-23` (law) — سیستم طراحی مشترک یک بار — Shared design system, built once
 - `LAW-PANELGEN-24` (law) — دسترس‌پذیری، عملکرد و سفر کامل — Accessibility, performance and full journey
 - `LAW-PANELGEN-25` (law) — نشست و امنیت مرورگر پنل — Panel session and browser security
+- `LAW-PANELGEN-26` (law) — سیستم طراحی قبل از کد، به سبک ProMax — Design system before code, ProMax style
 - `LAW-SEC-01` (law) — هکر دفاعی همیشه حاضر — Always-on defensive hacker
 - `LAW-SEC-02` (law) — تست منفی امنیتی و دروازه P0 — Security negative tests and the P0 gate
 - `registry` (registry) — registry

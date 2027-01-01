@@ -201,3 +201,11 @@ These laws are for building every web panel, mobile panel, dashboard, customer c
 - Explanation: Domain separation and permission screens are not security by themselves; the server rejects forged, cross-site and cross-tenant requests even when the interface hides them.
 - Exception: None.
 - Test: Negative tests for CSRF, stored and reflected XSS, session fixation and theft, CORS from an unnamed origin, and server-side cross-domain and cross-tenant access with test accounts.
+
+## LAW-PANELGEN-26 — سیستم طراحی قبل از کد، به سبک ProMax — Design system before code, ProMax style
+- Keywords: سیستم طراحی قبل از کد، UI UX ProMax، پالت رنگ و تایپوگرافی | design system before code, UI UX ProMax, color palette typography
+- Scope: Every panel, dashboard, landing page and interface, before any interface code is written.
+- Rule (EN): Before writing interface code, a design system is generated and recorded from the product type and audience: page pattern, visual style, semantic colour palette, typography pairing, spacing and effects, anti-patterns to avoid and a pre-delivery checklist. Rule priority is fixed: accessibility and touch first, then performance, then layout and responsive behaviour, then typography and colour, and decorative effects last. The recorded design system is the single source of truth, with one master and named page overrides only; colours, fonts and spacing come from it, never invented per page. Icons are real SVG icons, never emojis as icons. External design catalogs and skills are inspiration and lookup only; their source is never copied without a licence.
+- Explanation: A lookup and decision step before code prevents the generic, inconsistent interface that appears when styling is invented page by page.
+- Exception: None.
+- Test: The recorded design system exists before the first interface commit, pages use its tokens, priority order is respected in review, and the pre-delivery checklist is checked on phone and desktop.

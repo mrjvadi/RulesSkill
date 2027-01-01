@@ -571,6 +571,16 @@
       "source": "laws/PANEL-UIUX-LAWS.md"
     },
     {
+      "id": "LAW-PANELGEN-26",
+      "kind": "law",
+      "title": "سیستم طراحی قبل از کد، به سبک ProMax — Design system before code, ProMax style",
+      "title_fa": "سیستم طراحی قبل از کد، به سبک ProMax",
+      "title_en": "Design system before code, ProMax style",
+      "keywords": "سیستم طراحی قبل از کد، UI UX ProMax، پالت رنگ و تایپوگرافی | design system before code, UI UX ProMax, color palette typography",
+      "status": "approved",
+      "source": "laws/PANEL-UIUX-LAWS.md"
+    },
+    {
       "id": "LAW-SEC-01",
       "kind": "law",
       "title": "هکر دفاعی همیشه حاضر — Always-on defensive hacker",
@@ -1176,6 +1186,16 @@
       "kind": "registered_in"
     },
     {
+      "from": "LAW-PANELGEN-26",
+      "to": "pack-panel-uiux",
+      "kind": "executed_by"
+    },
+    {
+      "from": "LAW-PANELGEN-26",
+      "to": "registry",
+      "kind": "registered_in"
+    },
+    {
       "from": "LAW-SEC-01",
       "to": "pack-specialists",
       "kind": "executed_by"
@@ -1252,9 +1272,9 @@
     }
   ],
   "counts": {
-    "nodes": 71,
-    "edges": 110,
-    "laws": 59,
+    "nodes": 72,
+    "edges": 112,
+    "laws": 60,
     "skills": 11
   }
 }
