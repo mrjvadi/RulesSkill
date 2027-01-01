@@ -691,6 +691,46 @@
       "source": "laws/SECURITY-LAWS.md"
     },
     {
+      "id": "LAW-SEC-03",
+      "kind": "law",
+      "title": "تصمیم تنبیهی بدون داده لازم ممنوع — No punitive decision without the required data",
+      "title_fa": "تصمیم تنبیهی بدون داده لازم ممنوع",
+      "title_en": "No punitive decision without the required data",
+      "keywords": "تصمیم تنبیهی fail-closed، داده لازم حکم | punitive decision fail-closed, required decision data",
+      "status": "approved",
+      "source": "laws/SECURITY-LAWS.md"
+    },
+    {
+      "id": "LAW-SEC-04",
+      "kind": "law",
+      "title": "ارجاع تک‌مصرف کوتاه‌عمر برای استریم — Single-use short-lived stream references",
+      "title_fa": "ارجاع تک‌مصرف کوتاه‌عمر برای استریم",
+      "title_en": "Single-use short-lived stream references",
+      "keywords": "ارجاع تک مصرف استریم، لینک کوتاه عمر | single-use stream reference, short-lived link",
+      "status": "approved",
+      "source": "laws/SECURITY-LAWS.md"
+    },
+    {
+      "id": "LAW-SEC-05",
+      "kind": "law",
+      "title": "هویت فقط از پاکت امضاشده — Identity only from the signed envelope",
+      "title_fa": "هویت فقط از پاکت امضاشده",
+      "title_en": "Identity only from the signed envelope",
+      "keywords": "هویت پاکت امضاشده، بدنه درخواست هویت نیست | signed envelope identity, request body is not identity",
+      "status": "approved",
+      "source": "laws/SECURITY-LAWS.md"
+    },
+    {
+      "id": "LAW-SEC-06",
+      "kind": "law",
+      "title": "instance_id در همه رکوردها — instance_id on every record",
+      "title_fa": "instance_id در همه رکوردها",
+      "title_en": "instance_id on every record",
+      "keywords": "instance_id همه رکوردها، تست دسترسی نمونه دیگر | instance_id every record, cross-instance negative test",
+      "status": "approved",
+      "source": "laws/SECURITY-LAWS.md"
+    },
+    {
       "id": "registry",
       "kind": "registry",
       "title": "registry",
@@ -1360,6 +1400,46 @@
       "kind": "registered_in"
     },
     {
+      "from": "LAW-SEC-03",
+      "to": "pack-specialists",
+      "kind": "executed_by"
+    },
+    {
+      "from": "LAW-SEC-03",
+      "to": "registry",
+      "kind": "registered_in"
+    },
+    {
+      "from": "LAW-SEC-04",
+      "to": "pack-specialists",
+      "kind": "executed_by"
+    },
+    {
+      "from": "LAW-SEC-04",
+      "to": "registry",
+      "kind": "registered_in"
+    },
+    {
+      "from": "LAW-SEC-05",
+      "to": "pack-specialists",
+      "kind": "executed_by"
+    },
+    {
+      "from": "LAW-SEC-05",
+      "to": "registry",
+      "kind": "registered_in"
+    },
+    {
+      "from": "LAW-SEC-06",
+      "to": "pack-specialists",
+      "kind": "executed_by"
+    },
+    {
+      "from": "LAW-SEC-06",
+      "to": "registry",
+      "kind": "registered_in"
+    },
+    {
       "from": "pack-board",
       "to": "registry",
       "kind": "reads"
@@ -1421,9 +1501,9 @@
     }
   ],
   "counts": {
-    "nodes": 82,
-    "edges": 122,
-    "laws": 69,
+    "nodes": 86,
+    "edges": 130,
+    "laws": 73,
     "skills": 12
   }
 }

@@ -1,9 +1,9 @@
 # گراف پروژه
 
-- گره: 82
-- قانون: 69
+- گره: 86
+- قانون: 73
 - اسکیل: 12
-- یال: 122
+- یال: 130
 
 ## گره‌ها
 - `LAW-BOTUI-01` (law) — دکمه مسیر اصلی، دستور میانبر حرفه‌ای — Buttons are the main path, commands a pro shortcut
@@ -75,6 +75,10 @@
 - `LAW-PANELGEN-26` (law) — سیستم طراحی قبل از کد، به سبک ProMax — Design system before code, ProMax style
 - `LAW-SEC-01` (law) — هکر دفاعی همیشه حاضر — Always-on defensive hacker
 - `LAW-SEC-02` (law) — تست منفی امنیتی و دروازه P0 — Security negative tests and the P0 gate
+- `LAW-SEC-03` (law) — تصمیم تنبیهی بدون داده لازم ممنوع — No punitive decision without the required data
+- `LAW-SEC-04` (law) — ارجاع تک‌مصرف کوتاه‌عمر برای استریم — Single-use short-lived stream references
+- `LAW-SEC-05` (law) — هویت فقط از پاکت امضاشده — Identity only from the signed envelope
+- `LAW-SEC-06` (law) — instance_id در همه رکوردها — instance_id on every record
 - `registry` (registry) — registry
 - `pack-board` (skill) — pack-board
 - `pack-bot-ui` (skill) — pack-bot-ui

@@ -41,3 +41,35 @@ These laws cover every project and all its parts and depend on no specific proje
 - Explanation: Connection logs and audit carry no sensitive data or secrets.
 - Exception: None.
 - Test: Negative tests for broken responses, service outage, repeated retry and cost and quota caps, with test data locally.
+
+## LAW-SEC-03 — تصمیم تنبیهی بدون داده لازم ممنوع — No punitive decision without the required data
+- Keywords: تصمیم تنبیهی fail-closed، داده لازم حکم | punitive decision fail-closed, required decision data
+- Scope: Every ban, mute, delete, penalty, charge and access decision.
+- Rule (EN): When the data required for a punitive or money decision is missing, unknown or unverified, the decision is fail-closed: no punitive action, no stored verdict and disposition unknown, with a clear log of what was missing. A fallback score or default never substitutes for the required evidence, and exempt, admin and VIP protections are checked before any action.
+- Explanation: Punishing on missing evidence harms the innocent and cannot be undone cleanly.
+- Exception: None.
+- Test: Negative tests remove each required input and prove 0 punitive actions and 0 stored verdicts.
+
+## LAW-SEC-04 — ارجاع تک‌مصرف کوتاه‌عمر برای استریم — Single-use short-lived stream references
+- Keywords: ارجاع تک مصرف استریم، لینک کوتاه عمر | single-use stream reference, short-lived link
+- Scope: Every stream, download, playback and file-delivery reference.
+- Rule (EN): Access to a stream or file is granted through a single-use, short-lived reference bound to the user, the item and the purpose, stored only as a hash, expiring in minutes and burned on first use. A reusable or guessable link, and identity or price trusted from the link itself, are defects; reuse, expiry and cross-user use are rejected.
+- Explanation: A leaked permanent link is permanent access for everyone.
+- Exception: None.
+- Test: Reuse, expired, forged and other-user references are rejected; first valid use succeeds once.
+
+## LAW-SEC-05 — هویت فقط از پاکت امضاشده — Identity only from the signed envelope
+- Keywords: هویت پاکت امضاشده، بدنه درخواست هویت نیست | signed envelope identity, request body is not identity
+- Scope: Every service message, event and internal request.
+- Rule (EN): Identity, tenant and instance come only from the authenticated credential or signed envelope, never from fields inside the request body. A body that claims another user, tenant, instance, price or permission is ignored for identity and rejected when it conflicts; unsigned, forged and replayed envelopes never execute.
+- Explanation: Anything inside the body is attacker-controlled until the envelope proves who sent it.
+- Exception: None.
+- Test: Forged body identity, unsigned and replayed envelopes are rejected; signed identity wins over body claims.
+
+## LAW-SEC-06 — instance_id در همه رکوردها — instance_id on every record
+- Keywords: instance_id همه رکوردها، تست دسترسی نمونه دیگر | instance_id every record, cross-instance negative test
+- Scope: Every multi-instance record, table, cache key, file and log line.
+- Rule (EN): Every record carries its instance_id, set from the credential and enforced on read, write and delete with row-level security or a proven equivalent. A record without instance_id is a defect, and access from another instance is rejected on the server even when an id is guessed or leaked.
+- Explanation: Isolation that depends on the interface hiding rows is not isolation.
+- Exception: Truly global reference data, named explicitly in the law registry with no user data.
+- Test: Two-instance negative tests prove cross-instance read, write and delete all fail.
