@@ -1,9 +1,9 @@
 # گراف پروژه
 
-- گره: 118
-- قانون: 105
+- گره: 123
+- قانون: 110
 - اسکیل: 12
-- یال: 184
+- یال: 193
 
 ## گره‌ها
 - `LAW-BOTUI-01` (law) — دکمه مسیر اصلی، دستور میانبر حرفه‌ای — Buttons are the main path, commands a pro shortcut
@@ -57,6 +57,7 @@
 - `LAW-GEN-27` (law) — سقف و قفل کارت تصمیم هم‌زمان — Decision-card cap and concurrent lock
 - `LAW-GEN-28` (law) — قفل و مهلت رأی‌گیری هم‌زمان — Vote lock and deadline under concurrency
 - `LAW-GEN-29` (law) — ارجاع صفحه در پاسخ سند — Page citation in document answers
+- `LAW-GEN-30` (law) — قابلیت تازه پیش‌فرض خاموش و حذف بی‌اعلان با audit — New features default off, silent deletion with audit
 - `LAW-PANELGEN-01` (law) — کامپوننت واقعی، نه لایه نام‌گذاری — Real components, not a naming layer
 - `LAW-PANELGEN-02` (law) — انیمیشن با Motion برای همه — Motion animation for everyone
 - `LAW-PANELGEN-03` (law) — صفحه کامل نه پاپ‌آپ — Full page not popup
@@ -111,6 +112,10 @@
 - `LAW-SEC-26` (law) — پاک‌سازی راز روی همه جواب‌ها — Secret scrubbing on every response
 - `LAW-SEC-27` (law) — نرمال‌سازی لینک و رد راز داخل آن — Link normalization and rejecting secrets in links
 - `LAW-SEC-28` (law) — تسویه یک‌بارمصرف و رد سهم منفی — One-time settlement and rejecting negative shares
+- `LAW-SEC-29` (law) — چک مجوز پیش از انتشار evidence — Permission check before publishing evidence
+- `LAW-SEC-30` (law) — رد کلید تکراری JSON — Reject duplicate JSON keys
+- `LAW-SEC-31` (law) — فهرست کامل نگهبان و ضد ماسک — Complete guard inventory, anti-masking
+- `LAW-SEC-32` (law) — کمترین دسترسی ساخت stream هر هویت — Least-privilege stream creation per identity
 - `registry` (registry) — registry
 - `pack-board` (skill) — pack-board
 - `pack-bot-ui` (skill) — pack-bot-ui

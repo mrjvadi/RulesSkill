@@ -236,3 +236,11 @@ Template: `templates/project-laws/LAWS.md` — id `LAW-<PROJECT>-<AREA>-NN`, sco
 - Explanation: A document answer without a page is an opinion wearing a citation's clothes.
 - Exception: None.
 - Test: Sample claims and open the cited pages; each claim is found there or labelled unverified.
+
+## LAW-GEN-30 — قابلیت تازه پیش‌فرض خاموش و حذف بی‌اعلان با audit — New features default off, silent deletion with audit
+- Keywords: پیش فرض خاموش قابلیت تازه، تنظیم هر گروه حذف بی اعلان audit | new feature default off, per group setting silent deletion audit
+- Scope: Every new feature, lock and moderation behaviour in groups and products.
+- Rule (EN): A new feature ships default off with its own per-group or per-product setting, so current behaviour never breaks silently; enforcement deletions send no notice inside the group while audit and log records always remain, and exempt, VIP and admin immunity is checked first.
+- Explanation: Default-on surprises break trust; silent deletion without audit breaks accountability.
+- Exception: None.
+- Test: Fresh group sees the feature off and behaviour unchanged; enabling it deletes silently with a full audit record.

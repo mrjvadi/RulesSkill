@@ -511,6 +511,16 @@
       "source": "laws/GENERAL-LAWS.md"
     },
     {
+      "id": "LAW-GEN-30",
+      "kind": "law",
+      "title": "قابلیت تازه پیش‌فرض خاموش و حذف بی‌اعلان با audit — New features default off, silent deletion with audit",
+      "title_fa": "قابلیت تازه پیش‌فرض خاموش و حذف بی‌اعلان با audit",
+      "title_en": "New features default off, silent deletion with audit",
+      "keywords": "پیش فرض خاموش قابلیت تازه، تنظیم هر گروه حذف بی اعلان audit | new feature default off, per group setting silent deletion audit",
+      "status": "approved",
+      "source": "laws/GENERAL-LAWS.md"
+    },
+    {
       "id": "LAW-PANELGEN-01",
       "kind": "law",
       "title": "کامپوننت واقعی، نه لایه نام‌گذاری — Real components, not a naming layer",
@@ -1051,6 +1061,46 @@
       "source": "laws/SECURITY-LAWS.md"
     },
     {
+      "id": "LAW-SEC-29",
+      "kind": "law",
+      "title": "چک مجوز پیش از انتشار evidence — Permission check before publishing evidence",
+      "title_fa": "چک مجوز پیش از انتشار evidence",
+      "title_en": "Permission check before publishing evidence",
+      "keywords": "چک مجوز پیش انتشار evidence، ترتیب بررسی tier | permission check before evidence publish, tier check order",
+      "status": "approved",
+      "source": "laws/SECURITY-LAWS.md"
+    },
+    {
+      "id": "LAW-SEC-30",
+      "kind": "law",
+      "title": "رد کلید تکراری JSON — Reject duplicate JSON keys",
+      "title_fa": "رد کلید تکراری JSON",
+      "title_en": "Reject duplicate JSON keys",
+      "keywords": "رد کلید تکراری JSON، payload مبهم | duplicate JSON keys rejected, ambiguous payload",
+      "status": "approved",
+      "source": "laws/SECURITY-LAWS.md"
+    },
+    {
+      "id": "LAW-SEC-31",
+      "kind": "law",
+      "title": "فهرست کامل نگهبان و ضد ماسک — Complete guard inventory, anti-masking",
+      "title_fa": "فهرست کامل نگهبان و ضد ماسک",
+      "title_en": "Complete guard inventory, anti-masking",
+      "keywords": "فهرست کامل نگهبان ماسک، جدول بیرون فهرست | complete guard inventory masking, table outside inventory",
+      "status": "approved",
+      "source": "laws/SECURITY-LAWS.md"
+    },
+    {
+      "id": "LAW-SEC-32",
+      "kind": "law",
+      "title": "کمترین دسترسی ساخت stream هر هویت — Least-privilege stream creation per identity",
+      "title_fa": "کمترین دسترسی ساخت stream هر هویت",
+      "title_en": "Least-privilege stream creation per identity",
+      "keywords": "کمترین دسترسی ساخت stream هویت، ACL هر هویت | least privilege stream creation identity, per identity ACL",
+      "status": "approved",
+      "source": "laws/SECURITY-LAWS.md"
+    },
+    {
       "id": "registry",
       "kind": "registry",
       "title": "registry",
@@ -1490,6 +1540,11 @@
       "kind": "registered_in"
     },
     {
+      "from": "LAW-GEN-30",
+      "to": "registry",
+      "kind": "registered_in"
+    },
+    {
       "from": "LAW-PANELGEN-01",
       "to": "pack-panel-uiux",
       "kind": "executed_by"
@@ -2026,6 +2081,46 @@
     },
     {
       "from": "LAW-SEC-28",
+      "to": "registry",
+      "kind": "registered_in"
+    },
+    {
+      "from": "LAW-SEC-29",
+      "to": "pack-specialists",
+      "kind": "executed_by"
+    },
+    {
+      "from": "LAW-SEC-29",
+      "to": "registry",
+      "kind": "registered_in"
+    },
+    {
+      "from": "LAW-SEC-30",
+      "to": "pack-specialists",
+      "kind": "executed_by"
+    },
+    {
+      "from": "LAW-SEC-30",
+      "to": "registry",
+      "kind": "registered_in"
+    },
+    {
+      "from": "LAW-SEC-31",
+      "to": "pack-specialists",
+      "kind": "executed_by"
+    },
+    {
+      "from": "LAW-SEC-31",
+      "to": "registry",
+      "kind": "registered_in"
+    },
+    {
+      "from": "LAW-SEC-32",
+      "to": "pack-specialists",
+      "kind": "executed_by"
+    },
+    {
+      "from": "LAW-SEC-32",
       "to": "registry",
       "kind": "registered_in"
     },
@@ -2091,9 +2186,9 @@
     }
   ],
   "counts": {
-    "nodes": 118,
-    "edges": 184,
-    "laws": 105,
+    "nodes": 123,
+    "edges": 193,
+    "laws": 110,
     "skills": 12
   }
 }

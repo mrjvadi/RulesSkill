@@ -249,3 +249,35 @@ These laws cover every project and all its parts and depend on no specific proje
 - Explanation: Negative shares and replayed settlements are how ledgers quietly create money.
 - Exception: None.
 - Test: Negative share, zero payer and replayed settlement are rejected or return the first result once.
+
+## LAW-SEC-29 — چک مجوز پیش از انتشار evidence — Permission check before publishing evidence
+- Keywords: چک مجوز پیش انتشار evidence، ترتیب بررسی tier | permission check before evidence publish, tier check order
+- Scope: Every evidence, report, media and sensitive publish path.
+- Rule (EN): Authorization and tier checks run before any evidence or sensitive content is published, stored or announced, never after; a failed check means nothing was published, and the order is proven by a negative test that would catch publish-first.
+- Explanation: Publishing first and checking later leaks exactly what the check exists to protect.
+- Exception: None.
+- Test: Unauthorized publish attempt leaves 0 published evidence and 0 announcements.
+
+## LAW-SEC-30 — رد کلید تکراری JSON — Reject duplicate JSON keys
+- Keywords: رد کلید تکراری JSON، payload مبهم | duplicate JSON keys rejected, ambiguous payload
+- Scope: Every JSON request, event and config parser.
+- Rule (EN): JSON with duplicate keys is rejected, not parsed last-wins, because 2 readers can disagree on the value; the same applies to duplicate fields in other structured formats. Ambiguous payloads never reach business logic.
+- Explanation: Duplicate keys let an attacker show one value to the checker and another to the executor.
+- Exception: None.
+- Test: Duplicate-key payloads are rejected on every parser path.
+
+## LAW-SEC-31 — فهرست کامل نگهبان و ضد ماسک — Complete guard inventory, anti-masking
+- Keywords: فهرست کامل نگهبان ماسک، جدول بیرون فهرست | complete guard inventory masking, table outside inventory
+- Scope: Every security guard, RLS check and policy inventory.
+- Rule (EN): A guard's inventory covers every table, resource and path it claims to protect, generated from the real schema rather than hand-listed, and masking forms that make the guard report green while unprotected are negative-tested. A resource outside the inventory is a defect, not an oversight.
+- Explanation: A guard that does not know a table exists protects it not at all, while reporting green.
+- Exception: None.
+- Test: Add a table and a masking form; the guard fails until the table is inventoried and protected.
+
+## LAW-SEC-32 — کمترین دسترسی ساخت stream هر هویت — Least-privilege stream creation per identity
+- Keywords: کمترین دسترسی ساخت stream هویت، ACL هر هویت | least privilege stream creation identity, per identity ACL
+- Scope: Every message-bus, queue and stream identity.
+- Rule (EN): Each identity can create only the streams, subjects and consumers its own role needs; broad create access for every identity and a handler with access to all consumers are defects. ACLs are per identity, exact and negative-tested.
+- Explanation: If every identity can create everything, identity separation is decoration.
+- Exception: None.
+- Test: Each identity attempts out-of-role stream creation and consumption; all are denied.
