@@ -1,9 +1,9 @@
 # گراف پروژه
 
-- گره: 107
-- قانون: 94
+- گره: 110
+- قانون: 97
 - اسکیل: 12
-- یال: 166
+- یال: 171
 
 ## گره‌ها
 - `LAW-BOTUI-01` (law) — دکمه مسیر اصلی، دستور میانبر حرفه‌ای — Buttons are the main path, commands a pro shortcut
@@ -53,6 +53,7 @@
 - `LAW-GEN-23` (law) — ادغام فایل علامت و رد فایل خراب — Merge marker files, reject corrupt ones
 - `LAW-GEN-24` (law) — زمان‌سنجی زیر بار آلوده نامعتبر است — Timing under contaminated load is invalid
 - `LAW-GEN-25` (law) — اصلاح ایستا جدا از اثبات اجرایی — Static fix separate from runtime proof
+- `LAW-GEN-26` (law) — اشاره‌گر تکراری و بایگانی به‌جای حذف سابقه — Duplicate pointers and archiving instead of deleting history
 - `LAW-PANELGEN-01` (law) — کامپوننت واقعی، نه لایه نام‌گذاری — Real components, not a naming layer
 - `LAW-PANELGEN-02` (law) — انیمیشن با Motion برای همه — Motion animation for everyone
 - `LAW-PANELGEN-03` (law) — صفحه کامل نه پاپ‌آپ — Full page not popup
@@ -100,6 +101,8 @@
 - `LAW-SEC-19` (law) — رد symlink و فایل با دسترسی باز — Reject symlinks and openly accessible stored files
 - `LAW-SEC-20` (law) — انحصار اجاره بین instanceها — Lease exclusivity across instances
 - `LAW-SEC-21` (law) — سقف هم‌زمانی آپلود و خطای روشن — Upload concurrency cap and clear errors
+- `LAW-SEC-22` (law) — رد مرجع خالی پیش از ارسال — Reject empty references before sending
+- `LAW-SEC-23` (law) — کنترل و ابطال و انقضای روشن لینک اشتراک — Share-link control, revocation and clear expiry
 - `registry` (registry) — registry
 - `pack-board` (skill) — pack-board
 - `pack-bot-ui` (skill) — pack-bot-ui

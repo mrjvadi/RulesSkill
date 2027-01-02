@@ -193,3 +193,19 @@ These laws cover every project and all its parts and depend on no specific proje
 - Explanation: A truncated response teaches clients to retry blindly and multiplies the load.
 - Exception: None.
 - Test: Exceed the cap; excess gets a clear error, stored files are only complete ones.
+
+## LAW-SEC-22 — رد مرجع خالی پیش از ارسال — Reject empty references before sending
+- Keywords: مرجع stream خالی رد، ارسال خالی ممنوع | empty stream reference rejected, no empty send
+- Scope: Every stream, file, media and delivery send.
+- Rule (EN): An empty, zero-size or missing stream, file or media reference is rejected before sending with a clear error; nothing empty is ever sent as if it were content, and the failure names the missing reference instead of a generic send error.
+- Explanation: An empty send wastes the user's tap and hides the real missing-data defect.
+- Exception: None.
+- Test: Empty and zero-size references are rejected pre-send; valid content sends once.
+
+## LAW-SEC-23 — کنترل و ابطال و انقضای روشن لینک اشتراک — Share-link control, revocation and clear expiry
+- Keywords: کنترل ابطال لینک اشتراک، انقضای روشن لینک | share link revoke control, clear link expiry
+- Scope: Every share, invite and public link.
+- Rule (EN): Every share link is scoped to exactly 1 item and purpose, shows its expiry clearly to owner and recipient, and can be revoked by the owner at any time with immediate effect; an expired or revoked link answers with a clear message and grants nothing. A link that opens a whole account, folder or archive is a defect.
+- Explanation: A share link without revocation and visible expiry is permanent public access by accident.
+- Exception: None.
+- Test: Revoke and expire a link; both stop access immediately with a clear message.

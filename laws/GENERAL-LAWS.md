@@ -204,3 +204,11 @@ Template: `templates/project-laws/LAWS.md` — id `LAW-<PROJECT>-<AREA>-NN`, sco
 - Explanation: Code that reads correct and code that ran correct are 2 different facts.
 - Exception: None.
 - Test: Report lists static-fixed and runtime-proven items separately; no item crosses without run evidence.
+
+## LAW-GEN-26 — اشاره‌گر تکراری و بایگانی به‌جای حذف سابقه — Duplicate pointers and archiving instead of deleting history
+- Keywords: اشاره گر تکراری بایگانی، حذف فیزیکی سابقه ممنوع | duplicate pointer archive, no physical history deletion
+- Scope: Every history, log, index and record lifecycle.
+- Rule (EN): Duplicate entries collapse to 1 pointer to the original instead of copies, and old history is archived with its pointer kept, not physically deleted, unless a deletion law requires erasure; archived history stays findable and its retention and cap are explicit.
+- Explanation: Copies drift and physical deletion destroys the audit trail; pointers and archives keep both truth and space.
+- Exception: Erasure required by LAW-SEC-11 account deletion.
+- Test: Add a duplicate and age history past the cap; 1 pointer remains and archived history is findable.

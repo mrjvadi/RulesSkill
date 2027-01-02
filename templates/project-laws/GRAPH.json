@@ -471,6 +471,16 @@
       "source": "laws/GENERAL-LAWS.md"
     },
     {
+      "id": "LAW-GEN-26",
+      "kind": "law",
+      "title": "اشاره‌گر تکراری و بایگانی به‌جای حذف سابقه — Duplicate pointers and archiving instead of deleting history",
+      "title_fa": "اشاره‌گر تکراری و بایگانی به‌جای حذف سابقه",
+      "title_en": "Duplicate pointers and archiving instead of deleting history",
+      "keywords": "اشاره گر تکراری بایگانی، حذف فیزیکی سابقه ممنوع | duplicate pointer archive, no physical history deletion",
+      "status": "approved",
+      "source": "laws/GENERAL-LAWS.md"
+    },
+    {
       "id": "LAW-PANELGEN-01",
       "kind": "law",
       "title": "کامپوننت واقعی، نه لایه نام‌گذاری — Real components, not a naming layer",
@@ -941,6 +951,26 @@
       "source": "laws/SECURITY-LAWS.md"
     },
     {
+      "id": "LAW-SEC-22",
+      "kind": "law",
+      "title": "رد مرجع خالی پیش از ارسال — Reject empty references before sending",
+      "title_fa": "رد مرجع خالی پیش از ارسال",
+      "title_en": "Reject empty references before sending",
+      "keywords": "مرجع stream خالی رد، ارسال خالی ممنوع | empty stream reference rejected, no empty send",
+      "status": "approved",
+      "source": "laws/SECURITY-LAWS.md"
+    },
+    {
+      "id": "LAW-SEC-23",
+      "kind": "law",
+      "title": "کنترل و ابطال و انقضای روشن لینک اشتراک — Share-link control, revocation and clear expiry",
+      "title_fa": "کنترل و ابطال و انقضای روشن لینک اشتراک",
+      "title_en": "Share-link control, revocation and clear expiry",
+      "keywords": "کنترل ابطال لینک اشتراک، انقضای روشن لینک | share link revoke control, clear link expiry",
+      "status": "approved",
+      "source": "laws/SECURITY-LAWS.md"
+    },
+    {
       "id": "registry",
       "kind": "registry",
       "title": "registry",
@@ -1360,6 +1390,11 @@
       "kind": "registered_in"
     },
     {
+      "from": "LAW-GEN-26",
+      "to": "registry",
+      "kind": "registered_in"
+    },
+    {
       "from": "LAW-PANELGEN-01",
       "to": "pack-panel-uiux",
       "kind": "executed_by"
@@ -1826,6 +1861,26 @@
     },
     {
       "from": "LAW-SEC-21",
+      "to": "registry",
+      "kind": "registered_in"
+    },
+    {
+      "from": "LAW-SEC-22",
+      "to": "pack-specialists",
+      "kind": "executed_by"
+    },
+    {
+      "from": "LAW-SEC-22",
+      "to": "registry",
+      "kind": "registered_in"
+    },
+    {
+      "from": "LAW-SEC-23",
+      "to": "pack-specialists",
+      "kind": "executed_by"
+    },
+    {
+      "from": "LAW-SEC-23",
       "to": "registry",
       "kind": "registered_in"
     },
@@ -1891,9 +1946,9 @@
     }
   ],
   "counts": {
-    "nodes": 107,
-    "edges": 166,
-    "laws": 94,
+    "nodes": 110,
+    "edges": 171,
+    "laws": 97,
     "skills": 12
   }
 }
