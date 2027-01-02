@@ -801,6 +801,36 @@
       "source": "laws/SECURITY-LAWS.md"
     },
     {
+      "id": "LAW-SEC-11",
+      "kind": "law",
+      "title": "حذف کامل حساب بدون ردیف یتیم — Complete account deletion, no orphan rows",
+      "title_fa": "حذف کامل حساب بدون ردیف یتیم",
+      "title_en": "Complete account deletion, no orphan rows",
+      "keywords": "حذف کامل حساب ردیف یتیم، پاک کردن داده کاربر | complete account deletion orphan rows, erase user data",
+      "status": "approved",
+      "source": "laws/SECURITY-LAWS.md"
+    },
+    {
+      "id": "LAW-SEC-12",
+      "kind": "law",
+      "title": "AAD و امضای داده ذخیره‌شده — AAD and signatures on stored data",
+      "title_fa": "AAD و امضای داده ذخیره‌شده",
+      "title_en": "AAD and signatures on stored data",
+      "keywords": "AAD امضای داده ذخیره، فایل دستکاری شده رد | stored data AAD signature, tampered file rejected",
+      "status": "approved",
+      "source": "laws/SECURITY-LAWS.md"
+    },
+    {
+      "id": "LAW-SEC-13",
+      "kind": "law",
+      "title": "قفل و fencing چند replica — Locking and fencing across replicas",
+      "title_fa": "قفل و fencing چند replica",
+      "title_en": "Locking and fencing across replicas",
+      "keywords": "قفل fencing چند replica، دو نسخه فعال ممنوع | replica lock fencing, never two active copies",
+      "status": "approved",
+      "source": "laws/SECURITY-LAWS.md"
+    },
+    {
       "id": "registry",
       "kind": "registry",
       "title": "registry",
@@ -1565,6 +1595,36 @@
       "kind": "registered_in"
     },
     {
+      "from": "LAW-SEC-11",
+      "to": "pack-specialists",
+      "kind": "executed_by"
+    },
+    {
+      "from": "LAW-SEC-11",
+      "to": "registry",
+      "kind": "registered_in"
+    },
+    {
+      "from": "LAW-SEC-12",
+      "to": "pack-specialists",
+      "kind": "executed_by"
+    },
+    {
+      "from": "LAW-SEC-12",
+      "to": "registry",
+      "kind": "registered_in"
+    },
+    {
+      "from": "LAW-SEC-13",
+      "to": "pack-specialists",
+      "kind": "executed_by"
+    },
+    {
+      "from": "LAW-SEC-13",
+      "to": "registry",
+      "kind": "registered_in"
+    },
+    {
       "from": "pack-board",
       "to": "registry",
       "kind": "reads"
@@ -1626,9 +1686,9 @@
     }
   ],
   "counts": {
-    "nodes": 93,
-    "edges": 141,
-    "laws": 80,
+    "nodes": 96,
+    "edges": 147,
+    "laws": 83,
     "skills": 12
   }
 }

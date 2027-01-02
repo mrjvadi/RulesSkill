@@ -1,9 +1,9 @@
 # گراف پروژه
 
-- گره: 93
-- قانون: 80
+- گره: 96
+- قانون: 83
 - اسکیل: 12
-- یال: 141
+- یال: 147
 
 ## گره‌ها
 - `LAW-BOTUI-01` (law) — دکمه مسیر اصلی، دستور میانبر حرفه‌ای — Buttons are the main path, commands a pro shortcut
@@ -86,6 +86,9 @@
 - `LAW-SEC-08` (law) — hash و انقضا و سقف به جای متن خام — Hash, expiry and cap instead of raw text
 - `LAW-SEC-09` (law) — idempotency رویداد و ارسال تکراری — Event and send idempotency
 - `LAW-SEC-10` (law) — حافظه گروه و پیوی جدا — Group and private memory stay separate
+- `LAW-SEC-11` (law) — حذف کامل حساب بدون ردیف یتیم — Complete account deletion, no orphan rows
+- `LAW-SEC-12` (law) — AAD و امضای داده ذخیره‌شده — AAD and signatures on stored data
+- `LAW-SEC-13` (law) — قفل و fencing چند replica — Locking and fencing across replicas
 - `registry` (registry) — registry
 - `pack-board` (skill) — pack-board
 - `pack-bot-ui` (skill) — pack-bot-ui

@@ -105,3 +105,27 @@ These laws cover every project and all its parts and depend on no specific proje
 - Explanation: A shared memory key leaks private context into public rooms by design.
 - Exception: None.
 - Test: Say a fact in private, ask in group and prove it is absent; and the reverse.
+
+## LAW-SEC-11 — حذف کامل حساب بدون ردیف یتیم — Complete account deletion, no orphan rows
+- Keywords: حذف کامل حساب ردیف یتیم، پاک کردن داده کاربر | complete account deletion orphan rows, erase user data
+- Scope: Every account, user and instance deletion.
+- Rule (EN): Deleting an account removes or irreversibly anonymizes every row, file, cache entry, queue item and reference belonging to it, in one verified sweep with 0 orphan rows left; deletion is confirmed with its consequence first, is idempotent, and a partial deletion that leaves reachable data is a defect.
+- Explanation: Orphan rows are deleted users whose data still lives and can still leak.
+- Exception: Records the law requires keeping, named explicitly, anonymized and access-logged.
+- Test: Delete a seeded account and scan every store for its id; result is 0 reachable rows.
+
+## LAW-SEC-12 — AAD و امضای داده ذخیره‌شده — AAD and signatures on stored data
+- Keywords: AAD امضای داده ذخیره، فایل دستکاری شده رد | stored data AAD signature, tampered file rejected
+- Scope: Every encrypted or stored file, state blob and backup.
+- Rule (EN): Stored sensitive data is encrypted with authenticated encryption whose additional authenticated data binds it to its owner, instance and purpose, and backups and state files carry a signature and hash; a tampered, swapped or wrong-owner file is rejected before use, never partially applied.
+- Explanation: Encryption without binding lets an attacker swap one valid blob for another.
+- Exception: None.
+- Test: Flip bytes, swap owners and truncate; every tampered file is rejected and nothing applies.
+
+## LAW-SEC-13 — قفل و fencing چند replica — Locking and fencing across replicas
+- Keywords: قفل fencing چند replica، دو نسخه فعال ممنوع | replica lock fencing, never two active copies
+- Scope: Every service that can run more than 1 replica or copy.
+- Rule (EN): Where only 1 copy may act, replicas take a lease with a fencing token or epoch and every write carries it; a stale holder whose lease expired is fenced out and its writes are rejected, so 2 active copies can never both apply. Lock loss stops the work, it never continues unlocked.
+- Explanation: A lock without fencing fails exactly when a paused holder wakes up late.
+- Exception: Truly stateless read-only replicas, named explicitly.
+- Test: Pause the holder past expiry, hand over, resume it; its writes are rejected and only 1 copy applied.
