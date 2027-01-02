@@ -1,9 +1,9 @@
 # گراف پروژه
 
-- گره: 96
-- قانون: 83
+- گره: 100
+- قانون: 87
 - اسکیل: 12
-- یال: 147
+- یال: 155
 
 ## گره‌ها
 - `LAW-BOTUI-01` (law) — دکمه مسیر اصلی، دستور میانبر حرفه‌ای — Buttons are the main path, commands a pro shortcut
@@ -89,6 +89,10 @@
 - `LAW-SEC-11` (law) — حذف کامل حساب بدون ردیف یتیم — Complete account deletion, no orphan rows
 - `LAW-SEC-12` (law) — AAD و امضای داده ذخیره‌شده — AAD and signatures on stored data
 - `LAW-SEC-13` (law) — قفل و fencing چند replica — Locking and fencing across replicas
+- `LAW-SEC-14` (law) — هدر پروکسی فقط از پروکسی مورد اعتماد — Proxy headers only from a trusted proxy
+- `LAW-SEC-15` (law) — سقف زمان و هدر و بدنه سرور — Server time, header and body caps
+- `LAW-SEC-16` (law) — انتخاب خودکار فقط با حجم معلوم زیر سقف — Automatic choice only with known size under the cap
+- `LAW-SEC-17` (law) — خطای ذخیره علامت جدا از شکست ارسال — Marker-save error separate from send failure
 - `registry` (registry) — registry
 - `pack-board` (skill) — pack-board
 - `pack-bot-ui` (skill) — pack-bot-ui

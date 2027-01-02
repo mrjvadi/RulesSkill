@@ -129,3 +129,35 @@ These laws cover every project and all its parts and depend on no specific proje
 - Explanation: A lock without fencing fails exactly when a paused holder wakes up late.
 - Exception: Truly stateless read-only replicas, named explicitly.
 - Test: Pause the holder past expiry, hand over, resume it; its writes are rejected and only 1 copy applied.
+
+## LAW-SEC-14 — هدر پروکسی فقط از پروکسی مورد اعتماد — Proxy headers only from a trusted proxy
+- Keywords: هدر پروکسی مورد اعتماد، IP واقعی جعلی | trusted proxy headers, spoofed real IP
+- Scope: Every server behind a proxy, CDN or load balancer.
+- Rule (EN): Forwarded headers such as real IP, protocol and host are trusted only when the direct peer is a named trusted proxy; from any other peer they are ignored, so a client can never spoof its IP, scheme or host. Rate limits, audit and access decisions use the verified peer or the trusted-proxy value, never a raw client header.
+- Explanation: Trusting forwarded headers from everyone makes every IP-based control forgeable.
+- Exception: None.
+- Test: Send forged forwarded headers directly and through the trusted proxy; only the proxied value counts.
+
+## LAW-SEC-15 — سقف زمان و هدر و بدنه سرور — Server time, header and body caps
+- Keywords: سقف زمان هدر بدنه سرور، درخواست بزرگ رد | server timeout header body cap, oversized request rejected
+- Scope: Every HTTP and API server.
+- Rule (EN): Every server sets read, write and idle timeouts and caps on header size, body size and connection count; oversized or slow requests are rejected early with a clear error, before they consume memory, workers or quota. No endpoint reads an unbounded body into memory.
+- Explanation: Uncapped input is a denial-of-service invitation written into the server.
+- Exception: A named streaming endpoint with its own chunked cap and timeout.
+- Test: Oversized header, oversized body and slow-loris requests are rejected at the cap; normal traffic passes.
+
+## LAW-SEC-16 — انتخاب خودکار فقط با حجم معلوم زیر سقف — Automatic choice only with known size under the cap
+- Keywords: انتخاب خودکار حجم معلوم سقف، کیفیت خودکار حجم | automatic choice known size cap, auto quality size
+- Scope: Every automatic quality, format or variant selection.
+- Rule (EN): An automatic choice is made only when the resulting size is known before committing and is under the stated cap; unknown size means ask the user or pick the safe small option, never gamble on an oversized result. The chosen size and cap are shown when they affect cost or traffic.
+- Explanation: Automatic must never mean surprising the user with a huge download or bill.
+- Exception: None.
+- Test: Known-under-cap auto-selects, unknown or over-cap asks or falls back small.
+
+## LAW-SEC-17 — خطای ذخیره علامت جدا از شکست ارسال — Marker-save error separate from send failure
+- Keywords: خطای ذخیره علامت ارسال موفق، شکست ارسال جدا | marker save error after send, send failure separate
+- Scope: Every send-then-mark, dedupe and delivery flow.
+- Rule (EN): When a send succeeds but saving its marker, receipt or dedupe record fails, that is reported as its own error class, never as a send failure, and the message is not resent blindly; the flow reconciles the marker first so the user never receives a duplicate because bookkeeping failed.
+- Explanation: Calling a bookkeeping failure a send failure manufactures duplicates.
+- Exception: None.
+- Test: Fail the marker save after a successful send; 1 message delivered, error class is marker-save, no blind resend.

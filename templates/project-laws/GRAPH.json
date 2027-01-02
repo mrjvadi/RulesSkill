@@ -831,6 +831,46 @@
       "source": "laws/SECURITY-LAWS.md"
     },
     {
+      "id": "LAW-SEC-14",
+      "kind": "law",
+      "title": "هدر پروکسی فقط از پروکسی مورد اعتماد — Proxy headers only from a trusted proxy",
+      "title_fa": "هدر پروکسی فقط از پروکسی مورد اعتماد",
+      "title_en": "Proxy headers only from a trusted proxy",
+      "keywords": "هدر پروکسی مورد اعتماد، IP واقعی جعلی | trusted proxy headers, spoofed real IP",
+      "status": "approved",
+      "source": "laws/SECURITY-LAWS.md"
+    },
+    {
+      "id": "LAW-SEC-15",
+      "kind": "law",
+      "title": "سقف زمان و هدر و بدنه سرور — Server time, header and body caps",
+      "title_fa": "سقف زمان و هدر و بدنه سرور",
+      "title_en": "Server time, header and body caps",
+      "keywords": "سقف زمان هدر بدنه سرور، درخواست بزرگ رد | server timeout header body cap, oversized request rejected",
+      "status": "approved",
+      "source": "laws/SECURITY-LAWS.md"
+    },
+    {
+      "id": "LAW-SEC-16",
+      "kind": "law",
+      "title": "انتخاب خودکار فقط با حجم معلوم زیر سقف — Automatic choice only with known size under the cap",
+      "title_fa": "انتخاب خودکار فقط با حجم معلوم زیر سقف",
+      "title_en": "Automatic choice only with known size under the cap",
+      "keywords": "انتخاب خودکار حجم معلوم سقف، کیفیت خودکار حجم | automatic choice known size cap, auto quality size",
+      "status": "approved",
+      "source": "laws/SECURITY-LAWS.md"
+    },
+    {
+      "id": "LAW-SEC-17",
+      "kind": "law",
+      "title": "خطای ذخیره علامت جدا از شکست ارسال — Marker-save error separate from send failure",
+      "title_fa": "خطای ذخیره علامت جدا از شکست ارسال",
+      "title_en": "Marker-save error separate from send failure",
+      "keywords": "خطای ذخیره علامت ارسال موفق، شکست ارسال جدا | marker save error after send, send failure separate",
+      "status": "approved",
+      "source": "laws/SECURITY-LAWS.md"
+    },
+    {
       "id": "registry",
       "kind": "registry",
       "title": "registry",
@@ -1625,6 +1665,46 @@
       "kind": "registered_in"
     },
     {
+      "from": "LAW-SEC-14",
+      "to": "pack-specialists",
+      "kind": "executed_by"
+    },
+    {
+      "from": "LAW-SEC-14",
+      "to": "registry",
+      "kind": "registered_in"
+    },
+    {
+      "from": "LAW-SEC-15",
+      "to": "pack-specialists",
+      "kind": "executed_by"
+    },
+    {
+      "from": "LAW-SEC-15",
+      "to": "registry",
+      "kind": "registered_in"
+    },
+    {
+      "from": "LAW-SEC-16",
+      "to": "pack-specialists",
+      "kind": "executed_by"
+    },
+    {
+      "from": "LAW-SEC-16",
+      "to": "registry",
+      "kind": "registered_in"
+    },
+    {
+      "from": "LAW-SEC-17",
+      "to": "pack-specialists",
+      "kind": "executed_by"
+    },
+    {
+      "from": "LAW-SEC-17",
+      "to": "registry",
+      "kind": "registered_in"
+    },
+    {
       "from": "pack-board",
       "to": "registry",
       "kind": "reads"
@@ -1686,9 +1766,9 @@
     }
   ],
   "counts": {
-    "nodes": 96,
-    "edges": 147,
-    "laws": 83,
+    "nodes": 100,
+    "edges": 155,
+    "laws": 87,
     "skills": 12
   }
 }
