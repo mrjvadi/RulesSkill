@@ -521,6 +521,26 @@
       "source": "laws/GENERAL-LAWS.md"
     },
     {
+      "id": "LAW-GEN-31",
+      "kind": "law",
+      "title": "Restore وسط شروع و پخش کهنه ممنوع — No stale start after restore mid-start",
+      "title_fa": "Restore وسط شروع و پخش کهنه ممنوع",
+      "title_en": "No stale start after restore mid-start",
+      "keywords": "Restore وسط شروع پخش کهنه، generation شروع | restore mid start stale playback, start generation",
+      "status": "approved",
+      "source": "laws/GENERAL-LAWS.md"
+    },
+    {
+      "id": "LAW-GEN-32",
+      "kind": "law",
+      "title": "سقف طول claim رویداد و گیر نکردن صف — Event claim length cap, queue never stuck",
+      "title_fa": "سقف طول claim رویداد و گیر نکردن صف",
+      "title_en": "Event claim length cap, queue never stuck",
+      "keywords": "سقف طول claim رویداد، گیر نکردن صف | event claim length cap, queue never stuck",
+      "status": "approved",
+      "source": "laws/GENERAL-LAWS.md"
+    },
+    {
       "id": "LAW-PANELGEN-01",
       "kind": "law",
       "title": "کامپوننت واقعی، نه لایه نام‌گذاری — Real components, not a naming layer",
@@ -1101,6 +1121,26 @@
       "source": "laws/SECURITY-LAWS.md"
     },
     {
+      "id": "LAW-SEC-33",
+      "kind": "law",
+      "title": "fencing نسخه مشترک و رد نویسنده کهنه — Shared-version fencing, stale writer rejected",
+      "title_fa": "fencing نسخه مشترک و رد نویسنده کهنه",
+      "title_en": "Shared-version fencing, stale writer rejected",
+      "keywords": "fencing نسخه مشترک نویسنده کهنه، پاک شدن داده پروسه دیگر | shared version fencing stale writer, other process data erased",
+      "status": "approved",
+      "source": "laws/SECURITY-LAWS.md"
+    },
+    {
+      "id": "LAW-SEC-34",
+      "kind": "law",
+      "title": "رساندن lease به نشست ورکر و آزاد شدن قفل — Lease reaches the worker session, lock released on failed join",
+      "title_fa": "رساندن lease به نشست ورکر و آزاد شدن قفل",
+      "title_en": "Lease reaches the worker session, lock released on failed join",
+      "keywords": "رساندن lease نشست ورکر، آزاد شدن قفل Join ناموفق | lease worker session, lock released failed join",
+      "status": "approved",
+      "source": "laws/SECURITY-LAWS.md"
+    },
+    {
       "id": "registry",
       "kind": "registry",
       "title": "registry",
@@ -1545,6 +1585,16 @@
       "kind": "registered_in"
     },
     {
+      "from": "LAW-GEN-31",
+      "to": "registry",
+      "kind": "registered_in"
+    },
+    {
+      "from": "LAW-GEN-32",
+      "to": "registry",
+      "kind": "registered_in"
+    },
+    {
       "from": "LAW-PANELGEN-01",
       "to": "pack-panel-uiux",
       "kind": "executed_by"
@@ -2121,6 +2171,26 @@
     },
     {
       "from": "LAW-SEC-32",
+      "to": "registry",
+      "kind": "registered_in"
+    },
+    {
+      "from": "LAW-SEC-33",
+      "to": "pack-specialists",
+      "kind": "executed_by"
+    },
+    {
+      "from": "LAW-SEC-33",
+      "to": "registry",
+      "kind": "registered_in"
+    },
+    {
+      "from": "LAW-SEC-34",
+      "to": "pack-specialists",
+      "kind": "executed_by"
+    },
+    {
+      "from": "LAW-SEC-34",
       "to": "registry",
       "kind": "registered_in"
     },
@@ -2186,9 +2256,9 @@
     }
   ],
   "counts": {
-    "nodes": 123,
-    "edges": 193,
-    "laws": 110,
+    "nodes": 127,
+    "edges": 199,
+    "laws": 114,
     "skills": 12
   }
 }

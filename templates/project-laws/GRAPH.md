@@ -1,9 +1,9 @@
 # گراف پروژه
 
-- گره: 123
-- قانون: 110
+- گره: 127
+- قانون: 114
 - اسکیل: 12
-- یال: 193
+- یال: 199
 
 ## گره‌ها
 - `LAW-BOTUI-01` (law) — دکمه مسیر اصلی، دستور میانبر حرفه‌ای — Buttons are the main path, commands a pro shortcut
@@ -58,6 +58,8 @@
 - `LAW-GEN-28` (law) — قفل و مهلت رأی‌گیری هم‌زمان — Vote lock and deadline under concurrency
 - `LAW-GEN-29` (law) — ارجاع صفحه در پاسخ سند — Page citation in document answers
 - `LAW-GEN-30` (law) — قابلیت تازه پیش‌فرض خاموش و حذف بی‌اعلان با audit — New features default off, silent deletion with audit
+- `LAW-GEN-31` (law) — Restore وسط شروع و پخش کهنه ممنوع — No stale start after restore mid-start
+- `LAW-GEN-32` (law) — سقف طول claim رویداد و گیر نکردن صف — Event claim length cap, queue never stuck
 - `LAW-PANELGEN-01` (law) — کامپوننت واقعی، نه لایه نام‌گذاری — Real components, not a naming layer
 - `LAW-PANELGEN-02` (law) — انیمیشن با Motion برای همه — Motion animation for everyone
 - `LAW-PANELGEN-03` (law) — صفحه کامل نه پاپ‌آپ — Full page not popup
@@ -116,6 +118,8 @@
 - `LAW-SEC-30` (law) — رد کلید تکراری JSON — Reject duplicate JSON keys
 - `LAW-SEC-31` (law) — فهرست کامل نگهبان و ضد ماسک — Complete guard inventory, anti-masking
 - `LAW-SEC-32` (law) — کمترین دسترسی ساخت stream هر هویت — Least-privilege stream creation per identity
+- `LAW-SEC-33` (law) — fencing نسخه مشترک و رد نویسنده کهنه — Shared-version fencing, stale writer rejected
+- `LAW-SEC-34` (law) — رساندن lease به نشست ورکر و آزاد شدن قفل — Lease reaches the worker session, lock released on failed join
 - `registry` (registry) — registry
 - `pack-board` (skill) — pack-board
 - `pack-bot-ui` (skill) — pack-bot-ui

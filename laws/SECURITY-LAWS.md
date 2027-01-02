@@ -281,3 +281,19 @@ These laws cover every project and all its parts and depend on no specific proje
 - Explanation: If every identity can create everything, identity separation is decoration.
 - Exception: None.
 - Test: Each identity attempts out-of-role stream creation and consumption; all are denied.
+
+## LAW-SEC-33 — fencing نسخه مشترک و رد نویسنده کهنه — Shared-version fencing, stale writer rejected
+- Keywords: fencing نسخه مشترک نویسنده کهنه، پاک شدن داده پروسه دیگر | shared version fencing stale writer, other process data erased
+- Scope: Every shared store written by 2 or more parts or processes.
+- Rule (EN): Shared state carries 1 common version or epoch across all its parts, and every write presents the version it read; a stale writer whose version is behind is rejected and re-reads, never overwriting or erasing another process's newer data. Per-part versions that let one part roll back the whole are a defect.
+- Explanation: Without a shared version, the slowest writer wins and deletes everyone else's work.
+- Exception: None.
+- Test: Two writers race from the same version; the stale write is rejected and newer data survives.
+
+## LAW-SEC-34 — رساندن lease به نشست ورکر و آزاد شدن قفل — Lease reaches the worker session, lock released on failed join
+- Keywords: رساندن lease نشست ورکر، آزاد شدن قفل Join ناموفق | lease worker session, lock released failed join
+- Scope: Every worker, session and join flow under a lease or lock.
+- Rule (EN): A lease or lock taken for work is bound into the worker session that does the work, so the session itself is fenced when the lease ends; a failed join or start releases every lock it took, leaving no stuck group or resource lock behind.
+- Explanation: A lease that never reaches the session fences nothing, and a leaked lock blocks the group forever.
+- Exception: None.
+- Test: Expire the lease mid-session and fail a join; the session stops and no lock remains held.

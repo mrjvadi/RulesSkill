@@ -244,3 +244,19 @@ Template: `templates/project-laws/LAWS.md` — id `LAW-<PROJECT>-<AREA>-NN`, sco
 - Explanation: Default-on surprises break trust; silent deletion without audit breaks accountability.
 - Exception: None.
 - Test: Fresh group sees the feature off and behaviour unchanged; enabling it deletes silently with a full audit record.
+
+## LAW-GEN-31 — Restore وسط شروع و پخش کهنه ممنوع — No stale start after restore mid-start
+- Keywords: Restore وسط شروع پخش کهنه، generation شروع | restore mid start stale playback, start generation
+- Scope: Every restore, restart and start or playback flow.
+- Rule (EN): Restore and restart raise a generation or epoch, and any start begun before the restore is fenced out and never plays, sends or applies after it; only starts from the current generation proceed. A stale start completing after restore is a defect.
+- Explanation: A start that survives restore resurrects state the restore deliberately replaced.
+- Exception: None.
+- Test: Begin a start, restore mid-start, let it finish; nothing stale plays or applies.
+
+## LAW-GEN-32 — سقف طول claim رویداد و گیر نکردن صف — Event claim length cap, queue never stuck
+- Keywords: سقف طول claim رویداد، گیر نکردن صف | event claim length cap, queue never stuck
+- Scope: Every event claim, dedupe key and work queue.
+- Rule (EN): Event claims and dedupe keys have a length cap and a bounded store, and one oversized, corrupt or poison event is rejected or dead-lettered with a clear record, never blocking the queue behind it. A queue stuck on 1 bad item is a defect.
+- Explanation: One poison event must not become a denial of service for everything behind it.
+- Exception: None.
+- Test: Feed an oversized and a corrupt event; both are set aside and later events process normally.
