@@ -871,6 +871,46 @@
       "source": "laws/SECURITY-LAWS.md"
     },
     {
+      "id": "LAW-SEC-18",
+      "kind": "law",
+      "title": "claim پایدار پیش از اثر — Durable claim before the effect",
+      "title_fa": "claim پایدار پیش از اثر",
+      "title_en": "Durable claim before the effect",
+      "keywords": "claim dedup پایدار پیش اثر، replay بعد restart | durable claim before effect, replay after restart",
+      "status": "approved",
+      "source": "laws/SECURITY-LAWS.md"
+    },
+    {
+      "id": "LAW-SEC-19",
+      "kind": "law",
+      "title": "رد symlink و فایل با دسترسی باز — Reject symlinks and openly accessible stored files",
+      "title_fa": "رد symlink و فایل با دسترسی باز",
+      "title_en": "Reject symlinks and openly accessible stored files",
+      "keywords": "رد symlink فایل ذخیره، دسترسی باز فایل ممنوع | reject symlink stored file, open file access forbidden",
+      "status": "approved",
+      "source": "laws/SECURITY-LAWS.md"
+    },
+    {
+      "id": "LAW-SEC-20",
+      "kind": "law",
+      "title": "انحصار اجاره بین instanceها — Lease exclusivity across instances",
+      "title_fa": "انحصار اجاره بین instanceها",
+      "title_en": "Lease exclusivity across instances",
+      "keywords": "انحصار اجاره instance، یک مالک اجاره | lease exclusivity instances, one lease owner",
+      "status": "approved",
+      "source": "laws/SECURITY-LAWS.md"
+    },
+    {
+      "id": "LAW-SEC-21",
+      "kind": "law",
+      "title": "سقف هم‌زمانی آپلود و خطای روشن — Upload concurrency cap and clear errors",
+      "title_fa": "سقف هم‌زمانی آپلود و خطای روشن",
+      "title_en": "Upload concurrency cap and clear errors",
+      "keywords": "سقف همزمانی آپلود، خطای روشن پاسخ بریده | upload concurrency cap, clear error truncated response",
+      "status": "approved",
+      "source": "laws/SECURITY-LAWS.md"
+    },
+    {
       "id": "registry",
       "kind": "registry",
       "title": "registry",
@@ -1705,6 +1745,46 @@
       "kind": "registered_in"
     },
     {
+      "from": "LAW-SEC-18",
+      "to": "pack-specialists",
+      "kind": "executed_by"
+    },
+    {
+      "from": "LAW-SEC-18",
+      "to": "registry",
+      "kind": "registered_in"
+    },
+    {
+      "from": "LAW-SEC-19",
+      "to": "pack-specialists",
+      "kind": "executed_by"
+    },
+    {
+      "from": "LAW-SEC-19",
+      "to": "registry",
+      "kind": "registered_in"
+    },
+    {
+      "from": "LAW-SEC-20",
+      "to": "pack-specialists",
+      "kind": "executed_by"
+    },
+    {
+      "from": "LAW-SEC-20",
+      "to": "registry",
+      "kind": "registered_in"
+    },
+    {
+      "from": "LAW-SEC-21",
+      "to": "pack-specialists",
+      "kind": "executed_by"
+    },
+    {
+      "from": "LAW-SEC-21",
+      "to": "registry",
+      "kind": "registered_in"
+    },
+    {
       "from": "pack-board",
       "to": "registry",
       "kind": "reads"
@@ -1766,9 +1846,9 @@
     }
   ],
   "counts": {
-    "nodes": 100,
-    "edges": 155,
-    "laws": 87,
+    "nodes": 104,
+    "edges": 163,
+    "laws": 91,
     "skills": 12
   }
 }

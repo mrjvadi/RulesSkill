@@ -161,3 +161,35 @@ These laws cover every project and all its parts and depend on no specific proje
 - Explanation: Calling a bookkeeping failure a send failure manufactures duplicates.
 - Exception: None.
 - Test: Fail the marker save after a successful send; 1 message delivered, error class is marker-save, no blind resend.
+
+## LAW-SEC-18 — claim پایدار پیش از اثر — Durable claim before the effect
+- Keywords: claim dedup پایدار پیش اثر، replay بعد restart | durable claim before effect, replay after restart
+- Scope: Every event, update and one-time action that must apply exactly once.
+- Rule (EN): The claim or dedupe record is written durably before the effect is applied, in the same transaction or an atomic step, so a crash or restart between claim and effect never replays the action. In-memory dedupe alone is a defect; a duplicate delivered after restart returns the first result with 0 new effects.
+- Explanation: Dedupe that dies with the process protects nothing across the restart that matters.
+- Exception: None.
+- Test: Apply, restart, redeliver the same event; effect count stays 1.
+
+## LAW-SEC-19 — رد symlink و فایل با دسترسی باز — Reject symlinks and openly accessible stored files
+- Keywords: رد symlink فایل ذخیره، دسترسی باز فایل ممنوع | reject symlink stored file, open file access forbidden
+- Scope: Every stored state, secret, backup and data file.
+- Rule (EN): Stored sensitive files are opened without following symlinks, live in directories only the owner can enter, and are rejected or refused at startup when permissions are open to group or others. A symlinked or world-readable state or secret file is a defect, never silently used.
+- Explanation: A symlink swap or open permission turns the data file into someone else's file.
+- Exception: Truly public assets, named explicitly.
+- Test: Symlink the file and chmod it open; startup refuses both.
+
+## LAW-SEC-20 — انحصار اجاره بین instanceها — Lease exclusivity across instances
+- Keywords: انحصار اجاره instance، یک مالک اجاره | lease exclusivity instances, one lease owner
+- Scope: Every lease, session ownership and single-owner resource across instances.
+- Rule (EN): A lease has exactly 1 owner instance at a time, taken atomically with expiry and heartbeat; another instance sees and writes nothing of the leased resource until expiry or release, and takeover after expiry is explicit and audited. Two instances believing they both own the lease is a defect.
+- Explanation: Shared ownership belief is how 2 copies corrupt the same state politely.
+- Exception: None.
+- Test: Two instances race for the lease; 1 wins, the other reads and writes nothing until expiry.
+
+## LAW-SEC-21 — سقف هم‌زمانی آپلود و خطای روشن — Upload concurrency cap and clear errors
+- Keywords: سقف همزمانی آپلود، خطای روشن پاسخ بریده | upload concurrency cap, clear error truncated response
+- Scope: Every upload, import and heavy transfer endpoint.
+- Rule (EN): Uploads have a concurrency cap per user and globally; over-cap uploads get a clear retryable error, never a truncated, half-written or silently dropped response. A partial upload is discarded or resumed by rule, never stored as complete.
+- Explanation: A truncated response teaches clients to retry blindly and multiplies the load.
+- Exception: None.
+- Test: Exceed the cap; excess gets a clear error, stored files are only complete ones.

@@ -1,9 +1,9 @@
 # گراف پروژه
 
-- گره: 100
-- قانون: 87
+- گره: 104
+- قانون: 91
 - اسکیل: 12
-- یال: 155
+- یال: 163
 
 ## گره‌ها
 - `LAW-BOTUI-01` (law) — دکمه مسیر اصلی، دستور میانبر حرفه‌ای — Buttons are the main path, commands a pro shortcut
@@ -93,6 +93,10 @@
 - `LAW-SEC-15` (law) — سقف زمان و هدر و بدنه سرور — Server time, header and body caps
 - `LAW-SEC-16` (law) — انتخاب خودکار فقط با حجم معلوم زیر سقف — Automatic choice only with known size under the cap
 - `LAW-SEC-17` (law) — خطای ذخیره علامت جدا از شکست ارسال — Marker-save error separate from send failure
+- `LAW-SEC-18` (law) — claim پایدار پیش از اثر — Durable claim before the effect
+- `LAW-SEC-19` (law) — رد symlink و فایل با دسترسی باز — Reject symlinks and openly accessible stored files
+- `LAW-SEC-20` (law) — انحصار اجاره بین instanceها — Lease exclusivity across instances
+- `LAW-SEC-21` (law) — سقف هم‌زمانی آپلود و خطای روشن — Upload concurrency cap and clear errors
 - `registry` (registry) — registry
 - `pack-board` (skill) — pack-board
 - `pack-bot-ui` (skill) — pack-bot-ui
