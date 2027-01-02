@@ -212,3 +212,11 @@ Template: `templates/project-laws/LAWS.md` — id `LAW-<PROJECT>-<AREA>-NN`, sco
 - Explanation: Copies drift and physical deletion destroys the audit trail; pointers and archives keep both truth and space.
 - Exception: Erasure required by LAW-SEC-11 account deletion.
 - Test: Add a duplicate and age history past the cap; 1 pointer remains and archived history is findable.
+
+## LAW-GEN-27 — سقف و قفل کارت تصمیم هم‌زمان — Decision-card cap and concurrent lock
+- Keywords: سقف قفل کارت تصمیم، تصمیم همزمان تکراری | decision card cap lock, concurrent duplicate decision
+- Scope: Every decision, approval and confirmation card or prompt.
+- Rule (EN): Open decision cards have a cap per user and chat, each card is locked while being decided so concurrent taps decide once, and a decided card closes completely with its outcome recorded. Duplicate or stale cards never apply a second decision.
+- Explanation: Uncapped duplicate cards turn one decision into several conflicting ones.
+- Exception: None.
+- Test: Open cards past the cap and tap concurrently; cap holds and exactly 1 decision applies.

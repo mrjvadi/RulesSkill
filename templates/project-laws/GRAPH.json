@@ -481,6 +481,16 @@
       "source": "laws/GENERAL-LAWS.md"
     },
     {
+      "id": "LAW-GEN-27",
+      "kind": "law",
+      "title": "سقف و قفل کارت تصمیم هم‌زمان — Decision-card cap and concurrent lock",
+      "title_fa": "سقف و قفل کارت تصمیم هم‌زمان",
+      "title_en": "Decision-card cap and concurrent lock",
+      "keywords": "سقف قفل کارت تصمیم، تصمیم همزمان تکراری | decision card cap lock, concurrent duplicate decision",
+      "status": "approved",
+      "source": "laws/GENERAL-LAWS.md"
+    },
+    {
       "id": "LAW-PANELGEN-01",
       "kind": "law",
       "title": "کامپوننت واقعی، نه لایه نام‌گذاری — Real components, not a naming layer",
@@ -971,6 +981,36 @@
       "source": "laws/SECURITY-LAWS.md"
     },
     {
+      "id": "LAW-SEC-24",
+      "kind": "law",
+      "title": "پیام خلاصه بسته به همان چت — Summary messages bound to the same chat",
+      "title_fa": "پیام خلاصه بسته به همان چت",
+      "title_en": "Summary messages bound to the same chat",
+      "keywords": "پیام خلاصه همان چت، نشت گروه دیگر ممنوع | summary bound same chat, no other group leak",
+      "status": "approved",
+      "source": "laws/SECURITY-LAWS.md"
+    },
+    {
+      "id": "LAW-SEC-25",
+      "kind": "law",
+      "title": "نرمال‌سازی یونیکد در غربال — Unicode normalization in screening",
+      "title_fa": "نرمال‌سازی یونیکد در غربال",
+      "title_en": "Unicode normalization in screening",
+      "keywords": "نرمال سازی یونیکد غربال، نویسه نامرئی دور زدن | unicode normalization screening, invisible character bypass",
+      "status": "approved",
+      "source": "laws/SECURITY-LAWS.md"
+    },
+    {
+      "id": "LAW-SEC-26",
+      "kind": "law",
+      "title": "پاک‌سازی راز روی همه جواب‌ها — Secret scrubbing on every response",
+      "title_fa": "پاک‌سازی راز روی همه جواب‌ها",
+      "title_en": "Secret scrubbing on every response",
+      "keywords": "پاک سازی راز همه جواب ها، توکن در خروجی ممنوع | secret scrubbing every response, no token in output",
+      "status": "approved",
+      "source": "laws/SECURITY-LAWS.md"
+    },
+    {
       "id": "registry",
       "kind": "registry",
       "title": "registry",
@@ -1395,6 +1435,11 @@
       "kind": "registered_in"
     },
     {
+      "from": "LAW-GEN-27",
+      "to": "registry",
+      "kind": "registered_in"
+    },
+    {
       "from": "LAW-PANELGEN-01",
       "to": "pack-panel-uiux",
       "kind": "executed_by"
@@ -1881,6 +1926,36 @@
     },
     {
       "from": "LAW-SEC-23",
+      "to": "registry",
+      "kind": "registered_in"
+    },
+    {
+      "from": "LAW-SEC-24",
+      "to": "pack-specialists",
+      "kind": "executed_by"
+    },
+    {
+      "from": "LAW-SEC-24",
+      "to": "registry",
+      "kind": "registered_in"
+    },
+    {
+      "from": "LAW-SEC-25",
+      "to": "pack-specialists",
+      "kind": "executed_by"
+    },
+    {
+      "from": "LAW-SEC-25",
+      "to": "registry",
+      "kind": "registered_in"
+    },
+    {
+      "from": "LAW-SEC-26",
+      "to": "pack-specialists",
+      "kind": "executed_by"
+    },
+    {
+      "from": "LAW-SEC-26",
       "to": "registry",
       "kind": "registered_in"
     },
@@ -1946,9 +2021,9 @@
     }
   ],
   "counts": {
-    "nodes": 110,
-    "edges": 171,
-    "laws": 97,
+    "nodes": 114,
+    "edges": 178,
+    "laws": 101,
     "skills": 12
   }
 }

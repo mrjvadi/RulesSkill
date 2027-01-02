@@ -209,3 +209,27 @@ These laws cover every project and all its parts and depend on no specific proje
 - Explanation: A share link without revocation and visible expiry is permanent public access by accident.
 - Exception: None.
 - Test: Revoke and expire a link; both stop access immediately with a clear message.
+
+## LAW-SEC-24 — پیام خلاصه بسته به همان چت — Summary messages bound to the same chat
+- Keywords: پیام خلاصه همان چت، نشت گروه دیگر ممنوع | summary bound same chat, no other group leak
+- Scope: Every group summary, digest and cross-chat report.
+- Rule (EN): A summary is typed and bound to the exact chat it summarizes; messages from another group or chat never enter it, and the summary is delivered only to that chat or its owner. Cross-chat content in a summary is a leak defect, tested negatively.
+- Explanation: A summary that mixes chats publishes one room's words into another.
+- Exception: None.
+- Test: Seed 2 groups, summarize 1; 0 content from the other appears.
+
+## LAW-SEC-25 — نرمال‌سازی یونیکد در غربال — Unicode normalization in screening
+- Keywords: نرمال سازی یونیکد غربال، نویسه نامرئی دور زدن | unicode normalization screening, invisible character bypass
+- Scope: Every content, link, name and input screening.
+- Rule (EN): Screening normalizes Unicode first: compatibility forms, homoglyphs, zero-width and invisible characters, extra spacing and mixed scripts are folded before matching, so a blocked word or link cannot pass by disguise. The original text is preserved for display; only the screened form is normalized.
+- Explanation: A filter that matches raw bytes is bypassed by the first invisible character.
+- Exception: None.
+- Test: Disguised blocked content with zero-width, homoglyph and spacing variants is still caught.
+
+## LAW-SEC-26 — پاک‌سازی راز روی همه جواب‌ها — Secret scrubbing on every response
+- Keywords: پاک سازی راز همه جواب ها، توکن در خروجی ممنوع | secret scrubbing every response, no token in output
+- Scope: Every response, error, log, report and notification.
+- Rule (EN): Every outgoing response, error message, log line and report is scrubbed for secrets: tokens, keys, passwords, codes and credential-shaped strings are removed or masked before leaving, on success and failure paths alike. A secret in any output is a defect even when the request itself failed.
+- Explanation: Errors are where secrets leak most, because nobody scrubbed the failure path.
+- Exception: None.
+- Test: Plant secret-shaped values in success and error paths; none appears in output or logs.
