@@ -233,3 +233,19 @@ These laws cover every project and all its parts and depend on no specific proje
 - Explanation: Errors are where secrets leak most, because nobody scrubbed the failure path.
 - Exception: None.
 - Test: Plant secret-shaped values in success and error paths; none appears in output or logs.
+
+## LAW-SEC-27 — نرمال‌سازی لینک و رد راز داخل آن — Link normalization and rejecting secrets in links
+- Keywords: نرمال سازی لینک ضدتکراری، راز داخل لینک رد | link normalization dedupe, secret in link rejected
+- Scope: Every stored, deduped and shared link.
+- Rule (EN): Links are normalized before dedupe and storage: host case, trailing slash, tracking parameters and http/https variants of the same target collapse to 1 entry, while a link carrying a password, token or secret in it is rejected outright and never stored or forwarded.
+- Explanation: Unnormalized links duplicate work, and a secret inside a link leaks everywhere the link goes.
+- Exception: None.
+- Test: Variants of one link dedupe to 1; a link with embedded credentials is rejected.
+
+## LAW-SEC-28 — تسویه یک‌بارمصرف و رد سهم منفی — One-time settlement and rejecting negative shares
+- Keywords: تسویه یکبار مصرف سهم منفی رد، دفتر هزینه | one-time settlement negative share rejected, expense ledger
+- Scope: Every settlement, split, payout and expense ledger.
+- Rule (EN): A settlement applies exactly once under its idempotency key, negative shares and a zero or unknown payer are rejected, and shares sum to the settled total with rounding stated. A replayed settlement returns the first result and moves no money again.
+- Explanation: Negative shares and replayed settlements are how ledgers quietly create money.
+- Exception: None.
+- Test: Negative share, zero payer and replayed settlement are rejected or return the first result once.

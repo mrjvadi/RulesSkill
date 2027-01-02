@@ -491,6 +491,26 @@
       "source": "laws/GENERAL-LAWS.md"
     },
     {
+      "id": "LAW-GEN-28",
+      "kind": "law",
+      "title": "قفل و مهلت رأی‌گیری هم‌زمان — Vote lock and deadline under concurrency",
+      "title_fa": "قفل و مهلت رأی‌گیری هم‌زمان",
+      "title_en": "Vote lock and deadline under concurrency",
+      "keywords": "قفل مهلت رای گیری همزمان، رای بعد مهلت رد | vote lock deadline concurrent, late vote rejected",
+      "status": "approved",
+      "source": "laws/GENERAL-LAWS.md"
+    },
+    {
+      "id": "LAW-GEN-29",
+      "kind": "law",
+      "title": "ارجاع صفحه در پاسخ سند — Page citation in document answers",
+      "title_fa": "ارجاع صفحه در پاسخ سند",
+      "title_en": "Page citation in document answers",
+      "keywords": "ارجاع صفحه پاسخ سند، منبع صفحه دقیق | page citation document answer, exact page source",
+      "status": "approved",
+      "source": "laws/GENERAL-LAWS.md"
+    },
+    {
       "id": "LAW-PANELGEN-01",
       "kind": "law",
       "title": "کامپوننت واقعی، نه لایه نام‌گذاری — Real components, not a naming layer",
@@ -1011,6 +1031,26 @@
       "source": "laws/SECURITY-LAWS.md"
     },
     {
+      "id": "LAW-SEC-27",
+      "kind": "law",
+      "title": "نرمال‌سازی لینک و رد راز داخل آن — Link normalization and rejecting secrets in links",
+      "title_fa": "نرمال‌سازی لینک و رد راز داخل آن",
+      "title_en": "Link normalization and rejecting secrets in links",
+      "keywords": "نرمال سازی لینک ضدتکراری، راز داخل لینک رد | link normalization dedupe, secret in link rejected",
+      "status": "approved",
+      "source": "laws/SECURITY-LAWS.md"
+    },
+    {
+      "id": "LAW-SEC-28",
+      "kind": "law",
+      "title": "تسویه یک‌بارمصرف و رد سهم منفی — One-time settlement and rejecting negative shares",
+      "title_fa": "تسویه یک‌بارمصرف و رد سهم منفی",
+      "title_en": "One-time settlement and rejecting negative shares",
+      "keywords": "تسویه یکبار مصرف سهم منفی رد، دفتر هزینه | one-time settlement negative share rejected, expense ledger",
+      "status": "approved",
+      "source": "laws/SECURITY-LAWS.md"
+    },
+    {
       "id": "registry",
       "kind": "registry",
       "title": "registry",
@@ -1440,6 +1480,16 @@
       "kind": "registered_in"
     },
     {
+      "from": "LAW-GEN-28",
+      "to": "registry",
+      "kind": "registered_in"
+    },
+    {
+      "from": "LAW-GEN-29",
+      "to": "registry",
+      "kind": "registered_in"
+    },
+    {
       "from": "LAW-PANELGEN-01",
       "to": "pack-panel-uiux",
       "kind": "executed_by"
@@ -1956,6 +2006,26 @@
     },
     {
       "from": "LAW-SEC-26",
+      "to": "registry",
+      "kind": "registered_in"
+    },
+    {
+      "from": "LAW-SEC-27",
+      "to": "pack-specialists",
+      "kind": "executed_by"
+    },
+    {
+      "from": "LAW-SEC-27",
+      "to": "registry",
+      "kind": "registered_in"
+    },
+    {
+      "from": "LAW-SEC-28",
+      "to": "pack-specialists",
+      "kind": "executed_by"
+    },
+    {
+      "from": "LAW-SEC-28",
       "to": "registry",
       "kind": "registered_in"
     },
@@ -2021,9 +2091,9 @@
     }
   ],
   "counts": {
-    "nodes": 114,
-    "edges": 178,
-    "laws": 101,
+    "nodes": 118,
+    "edges": 184,
+    "laws": 105,
     "skills": 12
   }
 }

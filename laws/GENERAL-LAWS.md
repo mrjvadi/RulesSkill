@@ -220,3 +220,19 @@ Template: `templates/project-laws/LAWS.md` — id `LAW-<PROJECT>-<AREA>-NN`, sco
 - Explanation: Uncapped duplicate cards turn one decision into several conflicting ones.
 - Exception: None.
 - Test: Open cards past the cap and tap concurrently; cap holds and exactly 1 decision applies.
+
+## LAW-GEN-28 — قفل و مهلت رأی‌گیری هم‌زمان — Vote lock and deadline under concurrency
+- Keywords: قفل مهلت رای گیری همزمان، رای بعد مهلت رد | vote lock deadline concurrent, late vote rejected
+- Scope: Every poll, vote and group decision with a deadline.
+- Rule (EN): Voting is locked per session so concurrent votes count once each, votes after the deadline and from user 0 or unknown voters are rejected, and with 0 valid votes there is no winner. The result is computed once from the locked tally, never from racing partial counts.
+- Explanation: Racing tallies and late votes manufacture winners nobody chose.
+- Exception: None.
+- Test: Concurrent, late and unknown votes; tally counts each valid vote once and 0 votes means no winner.
+
+## LAW-GEN-29 — ارجاع صفحه در پاسخ سند — Page citation in document answers
+- Keywords: ارجاع صفحه پاسخ سند، منبع صفحه دقیق | page citation document answer, exact page source
+- Scope: Every answer, summary and extraction from a document.
+- Rule (EN): Answers drawn from a document cite the exact page or section each claim came from, so the reader can verify it in place; a claim without a locatable source is labelled unverified, never presented as document fact.
+- Explanation: A document answer without a page is an opinion wearing a citation's clothes.
+- Exception: None.
+- Test: Sample claims and open the cited pages; each claim is found there or labelled unverified.
