@@ -1,9 +1,9 @@
 # گراف پروژه
 
-- گره: 127
-- قانون: 114
+- گره: 131
+- قانون: 118
 - اسکیل: 12
-- یال: 199
+- یال: 203
 
 ## گره‌ها
 - `LAW-BOTUI-01` (law) — دکمه مسیر اصلی، دستور میانبر حرفه‌ای — Buttons are the main path, commands a pro shortcut
@@ -60,6 +60,10 @@
 - `LAW-GEN-30` (law) — قابلیت تازه پیش‌فرض خاموش و حذف بی‌اعلان با audit — New features default off, silent deletion with audit
 - `LAW-GEN-31` (law) — Restore وسط شروع و پخش کهنه ممنوع — No stale start after restore mid-start
 - `LAW-GEN-32` (law) — سقف طول claim رویداد و گیر نکردن صف — Event claim length cap, queue never stuck
+- `LAW-GEN-33` (law) — نرمال‌سازی منطقه زمانی در کلید نوبت — Timezone normalization in slot keys
+- `LAW-GEN-34` (law) — بررسی قابلیت و مشتری در لغو و تیک دوباره — Capability and customer check on cancel and re-tick
+- `LAW-GEN-35` (law) — حفظ جای فهرست انتظار و رد کاربر 0 — Waitlist place preserved, user 0 rejected
+- `LAW-GEN-36` (law) — سقف تاریخ و مدت و فاصله و رد صفر — Date, duration and distance caps, zero rejected
 - `LAW-PANELGEN-01` (law) — کامپوننت واقعی، نه لایه نام‌گذاری — Real components, not a naming layer
 - `LAW-PANELGEN-02` (law) — انیمیشن با Motion برای همه — Motion animation for everyone
 - `LAW-PANELGEN-03` (law) — صفحه کامل نه پاپ‌آپ — Full page not popup

@@ -541,6 +541,46 @@
       "source": "laws/GENERAL-LAWS.md"
     },
     {
+      "id": "LAW-GEN-33",
+      "kind": "law",
+      "title": "نرمال‌سازی منطقه زمانی در کلید نوبت — Timezone normalization in slot keys",
+      "title_fa": "نرمال‌سازی منطقه زمانی در کلید نوبت",
+      "title_en": "Timezone normalization in slot keys",
+      "keywords": "نرمال سازی منطقه زمانی کلید نوبت، نوبت دوبل یک لحظه | timezone normalization slot key, double booking same instant",
+      "status": "approved",
+      "source": "laws/GENERAL-LAWS.md"
+    },
+    {
+      "id": "LAW-GEN-34",
+      "kind": "law",
+      "title": "بررسی قابلیت و مشتری در لغو و تیک دوباره — Capability and customer check on cancel and re-tick",
+      "title_fa": "بررسی قابلیت و مشتری در لغو و تیک دوباره",
+      "title_en": "Capability and customer check on cancel and re-tick",
+      "keywords": "بررسی قابلیت مشتری لغو تیک دوباره، ساخت تازه ممنوع | capability customer check cancel retick, no recreation",
+      "status": "approved",
+      "source": "laws/GENERAL-LAWS.md"
+    },
+    {
+      "id": "LAW-GEN-35",
+      "kind": "law",
+      "title": "حفظ جای فهرست انتظار و رد کاربر 0 — Waitlist place preserved, user 0 rejected",
+      "title_fa": "حفظ جای فهرست انتظار و رد کاربر 0",
+      "title_en": "Waitlist place preserved, user 0 rejected",
+      "keywords": "حفظ جای فهرست انتظار پاسخ دوباره، رد کاربر صفر | waitlist place preserved reanswer, user zero rejected",
+      "status": "approved",
+      "source": "laws/GENERAL-LAWS.md"
+    },
+    {
+      "id": "LAW-GEN-36",
+      "kind": "law",
+      "title": "سقف تاریخ و مدت و فاصله و رد صفر — Date, duration and distance caps, zero rejected",
+      "title_fa": "سقف تاریخ و مدت و فاصله و رد صفر",
+      "title_en": "Date, duration and distance caps, zero rejected",
+      "keywords": "سقف تاریخ مدت فاصله، رد تاریخ صفر نام خالی | date duration distance caps, zero date empty name rejected",
+      "status": "approved",
+      "source": "laws/GENERAL-LAWS.md"
+    },
+    {
       "id": "LAW-PANELGEN-01",
       "kind": "law",
       "title": "کامپوننت واقعی، نه لایه نام‌گذاری — Real components, not a naming layer",
@@ -1595,6 +1635,26 @@
       "kind": "registered_in"
     },
     {
+      "from": "LAW-GEN-33",
+      "to": "registry",
+      "kind": "registered_in"
+    },
+    {
+      "from": "LAW-GEN-34",
+      "to": "registry",
+      "kind": "registered_in"
+    },
+    {
+      "from": "LAW-GEN-35",
+      "to": "registry",
+      "kind": "registered_in"
+    },
+    {
+      "from": "LAW-GEN-36",
+      "to": "registry",
+      "kind": "registered_in"
+    },
+    {
       "from": "LAW-PANELGEN-01",
       "to": "pack-panel-uiux",
       "kind": "executed_by"
@@ -2256,9 +2316,9 @@
     }
   ],
   "counts": {
-    "nodes": 127,
-    "edges": 199,
-    "laws": 114,
+    "nodes": 131,
+    "edges": 203,
+    "laws": 118,
     "skills": 12
   }
 }

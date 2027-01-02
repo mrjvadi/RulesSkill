@@ -260,3 +260,35 @@ Template: `templates/project-laws/LAWS.md` — id `LAW-<PROJECT>-<AREA>-NN`, sco
 - Explanation: One poison event must not become a denial of service for everything behind it.
 - Exception: None.
 - Test: Feed an oversized and a corrupt event; both are set aside and later events process normally.
+
+## LAW-GEN-33 — نرمال‌سازی منطقه زمانی در کلید نوبت — Timezone normalization in slot keys
+- Keywords: نرمال سازی منطقه زمانی کلید نوبت، نوبت دوبل یک لحظه | timezone normalization slot key, double booking same instant
+- Scope: Every booking, appointment and time-slot system.
+- Rule (EN): Slot keys are normalized to one canonical instant, so the same moment expressed in 2 timezones is 1 slot and can never be booked twice; the user's timezone is display only, and daylight-saving edges resolve to the canonical instant with the ambiguity stated.
+- Explanation: The same hour in 2 timezones is still the same hour.
+- Exception: None.
+- Test: Book the same instant via 2 timezones; the second booking is rejected as taken.
+
+## LAW-GEN-34 — بررسی قابلیت و مشتری در لغو و تیک دوباره — Capability and customer check on cancel and re-tick
+- Keywords: بررسی قابلیت مشتری لغو تیک دوباره، ساخت تازه ممنوع | capability customer check cancel retick, no recreation
+- Scope: Every cancel, tick, check-in and repeat action.
+- Rule (EN): Cancel, tick and re-tick verify the capability and the owning customer on the server every time, and repeating an already-applied action returns its existing result without creating a new record, charge or booking.
+- Explanation: A repeat tap must never mint a second record for the same act.
+- Exception: None.
+- Test: Cancel and tick twice as owner and as another customer; owner repeats are no-ops, other customer is rejected.
+
+## LAW-GEN-35 — حفظ جای فهرست انتظار و رد کاربر 0 — Waitlist place preserved, user 0 rejected
+- Keywords: حفظ جای فهرست انتظار پاسخ دوباره، رد کاربر صفر | waitlist place preserved reanswer, user zero rejected
+- Scope: Every waitlist, queue and RSVP list.
+- Rule (EN): Answering again updates the existing waitlist entry and preserves its place and original time; user 0 and unknown users are rejected, and capacity promotion follows the preserved order.
+- Explanation: Re-answering must not send a person to the back of the line.
+- Exception: None.
+- Test: Re-answer from the middle of the list; place and time are unchanged, user 0 is rejected.
+
+## LAW-GEN-36 — سقف تاریخ و مدت و فاصله و رد صفر — Date, duration and distance caps, zero rejected
+- Keywords: سقف تاریخ مدت فاصله، رد تاریخ صفر نام خالی | date duration distance caps, zero date empty name rejected
+- Scope: Every date, duration, distance and named-record input.
+- Rule (EN): Dates, durations and distances have explicit caps and floors, and zero dates, empty names and out-of-range values are rejected with a clear message before storage; nothing invalid is stored hoping to fix it later.
+- Explanation: A zero date stored today is a wrong report forever.
+- Exception: None.
+- Test: Zero date, empty name and over-cap duration or distance are all rejected pre-storage.
