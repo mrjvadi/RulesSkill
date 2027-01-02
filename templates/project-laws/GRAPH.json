@@ -441,6 +441,36 @@
       "source": "laws/GENERAL-LAWS.md"
     },
     {
+      "id": "LAW-GEN-23",
+      "kind": "law",
+      "title": "ادغام فایل علامت و رد فایل خراب — Merge marker files, reject corrupt ones",
+      "title_fa": "ادغام فایل علامت و رد فایل خراب",
+      "title_en": "Merge marker files, reject corrupt ones",
+      "keywords": "ادغام همزمان فایل علامت، فایل خراب بازنویسی بیصدا | concurrent marker file merge, corrupt file silent overwrite",
+      "status": "approved",
+      "source": "laws/GENERAL-LAWS.md"
+    },
+    {
+      "id": "LAW-GEN-24",
+      "kind": "law",
+      "title": "زمان‌سنجی زیر بار آلوده نامعتبر است — Timing under contaminated load is invalid",
+      "title_fa": "زمان‌سنجی زیر بار آلوده نامعتبر است",
+      "title_en": "Timing under contaminated load is invalid",
+      "keywords": "زمان سنجی بار آلوده نامعتبر، بنچمارک صادقانه | timing contaminated load invalid, honest benchmark",
+      "status": "approved",
+      "source": "laws/GENERAL-LAWS.md"
+    },
+    {
+      "id": "LAW-GEN-25",
+      "kind": "law",
+      "title": "اصلاح ایستا جدا از اثبات اجرایی — Static fix separate from runtime proof",
+      "title_fa": "اصلاح ایستا جدا از اثبات اجرایی",
+      "title_en": "Static fix separate from runtime proof",
+      "keywords": "اصلاح ایستا اثبات اجرایی، کد درست اجرا نشده | static fix runtime proof, code fixed not proven",
+      "status": "approved",
+      "source": "laws/GENERAL-LAWS.md"
+    },
+    {
       "id": "LAW-PANELGEN-01",
       "kind": "law",
       "title": "کامپوننت واقعی، نه لایه نام‌گذاری — Real components, not a naming layer",
@@ -1315,6 +1345,21 @@
       "kind": "registered_in"
     },
     {
+      "from": "LAW-GEN-23",
+      "to": "registry",
+      "kind": "registered_in"
+    },
+    {
+      "from": "LAW-GEN-24",
+      "to": "registry",
+      "kind": "registered_in"
+    },
+    {
+      "from": "LAW-GEN-25",
+      "to": "registry",
+      "kind": "registered_in"
+    },
+    {
       "from": "LAW-PANELGEN-01",
       "to": "pack-panel-uiux",
       "kind": "executed_by"
@@ -1846,9 +1891,9 @@
     }
   ],
   "counts": {
-    "nodes": 104,
-    "edges": 163,
-    "laws": 91,
+    "nodes": 107,
+    "edges": 166,
+    "laws": 94,
     "skills": 12
   }
 }

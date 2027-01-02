@@ -180,3 +180,27 @@ Template: `templates/project-laws/LAWS.md` — id `LAW-<PROJECT>-<AREA>-NN`, sco
 - Explanation: Mixed reports make the user re-sort work the system should have kept apart.
 - Exception: Only when the user explicitly asks to move or combine.
 - Test: Reports for 2 projects arrive; each appears only in its own chat with no cross-reading.
+
+## LAW-GEN-23 — ادغام فایل علامت و رد فایل خراب — Merge marker files, reject corrupt ones
+- Keywords: ادغام همزمان فایل علامت، فایل خراب بازنویسی بیصدا | concurrent marker file merge, corrupt file silent overwrite
+- Scope: Every shared marker, dedupe, state and index file written by more than 1 writer.
+- Rule (EN): Concurrent writers read and merge before writing under a lock, so 2 copies never erase each other's markers; a corrupt or unparsable marker file is rejected and reported, never silently overwritten with an empty one, and the original is preserved for inspection.
+- Explanation: Silent overwrite of a corrupt file destroys the evidence and every marker in it.
+- Exception: None.
+- Test: Two writers add markers concurrently and both survive; a corrupt file is refused and preserved.
+
+## LAW-GEN-24 — زمان‌سنجی زیر بار آلوده نامعتبر است — Timing under contaminated load is invalid
+- Keywords: زمان سنجی بار آلوده نامعتبر، بنچمارک صادقانه | timing contaminated load invalid, honest benchmark
+- Scope: Every speed, latency and performance measurement.
+- Rule (EN): A timing measured while the machine, network or service carries unrelated load is declared invalid and reported as such, with the contamination named; it is never presented as the real number. Valid timing states its conditions: sample, cache state, concurrency and resource cap, and repeats enough to show variance.
+- Explanation: A contaminated number defended as real misleads every decision built on it.
+- Exception: None.
+- Test: Measure under load and clean; the loaded run is labelled invalid, the clean run states conditions.
+
+## LAW-GEN-25 — اصلاح ایستا جدا از اثبات اجرایی — Static fix separate from runtime proof
+- Keywords: اصلاح ایستا اثبات اجرایی، کد درست اجرا نشده | static fix runtime proof, code fixed not proven
+- Scope: Every fix, review and delivery claim.
+- Rule (EN): A static fix, code review or passing build is reported separately from runtime proof; work is called proven only after it actually ran in its real path with evidence, and unproven parts are named honestly instead of implied done. Static approval never upgrades itself into runtime proof.
+- Explanation: Code that reads correct and code that ran correct are 2 different facts.
+- Exception: None.
+- Test: Report lists static-fixed and runtime-proven items separately; no item crosses without run evidence.

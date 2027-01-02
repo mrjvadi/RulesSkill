@@ -1,9 +1,9 @@
 # گراف پروژه
 
-- گره: 104
-- قانون: 91
+- گره: 107
+- قانون: 94
 - اسکیل: 12
-- یال: 163
+- یال: 166
 
 ## گره‌ها
 - `LAW-BOTUI-01` (law) — دکمه مسیر اصلی، دستور میانبر حرفه‌ای — Buttons are the main path, commands a pro shortcut
@@ -50,6 +50,9 @@
 - `LAW-GEN-20` (law) — سقف زمان و busy و خطای هر عملیات — Time cap, busy state and error for every operation
 - `LAW-GEN-21` (law) — زبان انتخابی در همه سطح‌ها می‌ماند — The chosen language stays on every surface
 - `LAW-GEN-22` (law) — گزارش هر پروژه در چت خودش — Each project report in its own chat
+- `LAW-GEN-23` (law) — ادغام فایل علامت و رد فایل خراب — Merge marker files, reject corrupt ones
+- `LAW-GEN-24` (law) — زمان‌سنجی زیر بار آلوده نامعتبر است — Timing under contaminated load is invalid
+- `LAW-GEN-25` (law) — اصلاح ایستا جدا از اثبات اجرایی — Static fix separate from runtime proof
 - `LAW-PANELGEN-01` (law) — کامپوننت واقعی، نه لایه نام‌گذاری — Real components, not a naming layer
 - `LAW-PANELGEN-02` (law) — انیمیشن با Motion برای همه — Motion animation for everyone
 - `LAW-PANELGEN-03` (law) — صفحه کامل نه پاپ‌آپ — Full page not popup
